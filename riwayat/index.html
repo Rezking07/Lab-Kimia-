@@ -1,0 +1,951 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Riwayat Pengerjaan · Lab Kimia Virtual</title>
+<style>
+:root{--hijau:#006c38;--kertas:#f6f7f4;--tinta:#1d2420;--abu:#5f6a63;--garis:#dfe3dd}
+*{box-sizing:border-box}body{margin:0;background:var(--kertas);color:var(--tinta);font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:var(--hijau);color:#fff;padding:28px 20px}header div,main{max-width:820px;margin:0 auto}
+h1{margin:0 0 4px;font-size:26px}header p{margin:2px 0;opacity:.92}
+main{padding:20px}
+.ringkas{background:#fff;border:1px solid var(--garis);border-radius:12px;padding:16px 20px;margin-bottom:22px}
+.ringkas h2{font-size:17px;margin:0 0 8px}.ringkas ol{margin:0;padding-left:20px;font-size:14px}.ringkas li time{color:var(--abu);font-variant-numeric:tabular-nums;margin-right:6px}
+details summary{cursor:pointer;font-weight:600;margin-top:10px}
+.pesan{border-radius:12px;padding:12px 16px;margin:10px 0;border:1px solid var(--garis);background:#fff;overflow-wrap:anywhere}
+.pesan.siswa{background:#e6f3ec;border-color:#bcdcc9;margin-left:12%}
+.pesan.ai{margin-right:6%}
+.kepala{display:flex;justify-content:space-between;gap:10px;font-size:13px;margin-bottom:4px}.kepala time{color:var(--abu)}
+.siswa .kepala b{color:var(--hijau)}
+.isi h4{margin:10px 0 2px;font-size:15px}.isi ul,.isi ol{margin:4px 0;padding-left:22px}.sp{margin:0;height:6px}
+code{background:#eef0ec;padding:1px 5px;border-radius:4px;font-size:13px}pre{background:#eef0ec;padding:10px;border-radius:8px;overflow:auto}pre code{background:none;padding:0}
+blockquote{margin:6px 0;padding:6px 12px;border-left:3px solid var(--hijau);background:#f2f6f3}
+table{border-collapse:collapse;margin:8px 0;font-size:14px;width:100%}th,td{border:1px solid var(--garis);padding:5px 8px;text-align:left;vertical-align:top}th{background:#f2f6f3}.isi{overflow-x:auto}
+a{color:var(--hijau)}
+@media print{header{background:none;color:var(--tinta);border-bottom:2px solid var(--hijau)}.pesan{break-inside:avoid}details{display:block}}
+</style></head><body>
+<header><div><h1>Riwayat Pengerjaan: Lab Kimia Virtual</h1>
+<p>Raden Rezky Alifiano Khalfani · XII-I · SMA Negeri 5 Bandung</p>
+<p>Dikerjakan bersama asisten AI <b>Claude Code</b> (Anthropic), 04/12 16:20 – 05/12 15:18 WIB</p></div></header>
+<main>
+<section class="ringkas"><h2>Ringkasan</h2>
+<p>Halaman ini berisi percakapan lengkap selama situs dibuat: 30 pesan dari saya dan semua jawaban AI. Saya menentukan ide, fitur, dan arah tampilannya, lalu mengecek hasilnya; AI menulis kode dan menjelaskan langkahnya. Perintah teknis yang dijalankan AI di balik layar tidak ditampilkan.</p>
+<p>Situs: <a href="https://rezking07.github.io/Lab-Kimia-/">rezking07.github.io/Lab-Kimia-</a></p>
+<details><summary>Catatan versi (git commit, 19 langkah)</summary><ol><li><time>04/12 23:00</time> feat: model sel volta dan tabel potensial reduksi standar</li><li><time>04/12 23:08</time> feat: kerangka situs, Ruang 1 sel volta isometrik, tutorial terpandu, buku catatan</li><li><time>04/12 23:09</time> fix: konfirmasi hapus di halaman, salin tabel, rute hash sederhana</li><li><time>05/12 00:13</time> feat: anoda menipis &amp; katoda menebal (Hukum Faraday), grafik massa, perapian visual</li><li><time>05/12 00:28</time> feat: anoda terkikis bergerigi &amp; endapan kristal di katoda yang tumbuh halus</li><li><time>05/12 00:32</time> Mode gelap, kartu Tahukah kamu?, dan perbandingan dengan baterai asli</li><li><time>05/12 00:40</time> Tab mode Ruang Elektrokimia + mode Baterai Buah</li><li><time>05/12 00:45</time> Mode Elektrolisis: tabung U, catu daya DC, 5 larutan, Hukum Faraday</li><li><time>05/12 00:49</time> Mode Korosi: rak 6 tabung reaksi, karat bertahap 0–7 hari, proteksi katodik</li><li><time>05/12 00:51</time> Mode Tantangan: 12 misi otomatis, bintang, sertifikat bernama yang bisa dicetak</li><li><time>05/12 00:53</time> Kartu QR (qrcode-generator, tanpa layanan luar), catatan status desain</li><li><time>05/12 01:16</time> Ruang 2 Lab Organik: kanvas rakit molekul dan penamaan IUPAC otomatis</li><li><time>05/12 01:54</time> Lab Organik: kanvas lebih mulus (animasi, pratinjau, Rapikan) dan mode Model 3D bola-pasak</li><li><time>05/12 02:10</time> Model 3D: keterangan sudut ikatan (busur + label), hover menampilkan semua sudut, penjelasan VSEPR</li><li><time>05/12 03:36</time> Perbarui tampilan: tema buku catatan lab, beranda baru dengan molekul 3D, font Bricolage Grotesque</li><li><time>05/12 04:07</time> Tambah efek suara (Web Audio) di semua ruang, dengan tombol nyala/mati</li><li><time>05/12 05:05</time> Model 3D interaktif untuk Ruang Elektrokimia</li><li><time>05/12 05:32</time> Optimasi 3D: resolusi adaptif, bayangan sesuai kebutuhan, gelembung ringan</li><li><time>05/12 07:49</time> Paket rilis: rilis/index.html, panduan pasang, README</li></ol></details>
+</section>
+<div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>04/12 16:20 WIB</time></div><div class="isi">gw kan ada tugas kimia buat bikin sesuatu menarik tentang kimia level kelas 12, kira kira apa ya ide<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>04/12 16:20 WIB</time></div><div class="isi">Ini beberapa ide yang pas sama materi kimia kelas 12, dikelompokin per bab biar gampang disesuaiin sama yang lagi dipelajari:<br>
+<p class=sp></p>
+<h4>🧪 Eksperimen / produk (paling gampang bikin &quot;wow&quot;)</h4>
+<p class=sp></p>
+<table>
+<tr><th>Ide</th><th>Materi</th><th>Kenapa menarik</th></tr>
+<tr><td><b>Baterai dari buah/kentang</b> buat nyalain LED</td><td>Sel volta (elektrokimia)</td><td>Bahannya murah (lemon, kentang, paku seng, kabel tembaga). Bisa dibandingin buah mana yang tegangannya paling tinggi.</td></tr>
+<tr><td><b>Es krim tanpa kulkas</b> (pakai es + garam)</td><td>Sifat koligatif: penurunan titik beku</td><td>Bisa dimakan bareng sekelas 😄. Bisa juga dibandingin garam dapur vs gula vs tanpa apa-apa.</td></tr>
+<tr><td><b>Sabun dari minyak jelantah</b></td><td>Lipid &amp; reaksi penyabunan</td><td>Nyambung sama isu lingkungan. Hati-hati, NaOH itu korosif.</td></tr>
+<tr><td><b>Lapis tembaga ke koin/kunci</b></td><td>Elektrolisis</td><td>Hasilnya kelihatan jelas, cukup pakai baterai 9V + larutan CuSO₄.</td></tr>
+<tr><td><b>Uji korosi paku</b> di air, air garam, cuka, dan minyak</td><td>Korosi &amp; cara mencegahnya</td><td>Didokumentasiin pakai time-lapse seminggu, hasilnya keren buat presentasi.</td></tr>
+<tr><td><b>Bioplastik dari pati singkong atau susu</b></td><td>Polimer</td><td>Lagi relevan sama isu sampah plastik.</td></tr>
+</table>
+<p class=sp></p>
+<h4>💻 Digital / kreatif (kalau nggak bisa praktikum)</h4>
+<ul>
+<li><b>Web simulasi interaktif</b>, misalnya simulasi sel volta: pilih dua logam, langsung muncul nilai E°sel dan arah elektronnya.</li>
+<li><b>Game kuis</b> tata nama senyawa karbon (alkohol, eter, aldehid, keton, ester).</li>
+<li><b>Video pendek ala TikTok/Reels</b>, misalnya &quot;kimia di balik baterai HP&quot; atau &quot;kenapa jalan di negara bersalju ditaburin garam&quot;.</li>
+<li><b>Infografis atau poster</b> tentang polimer di kehidupan sehari-hari.</li>
+</ul>
+<h4>Rekomendasi gw</h4>
+<ul>
+<li>Kalau <b>boleh praktikum</b>: <b>baterai buah</b> atau <b>es krim koligatif</b>. Murah, aman, dan gampang dijelasin konsepnya.</li>
+<li>Kalau <b>bentuknya digital</b>: <b>web simulasi sel volta</b>. Jarang ada yang bikin, jadi bakal kelihatan beda.</li>
+</ul>
+Kalau mau, gw bisa langsung bantu bikinin, misalnya web simulasi interaktifnya, atau langkah kerja plus laporan praktikumnya. Tugasnya disuruh bikin apa sih: produk, presentasi, atau bebas? Terus lagi bahas bab apa sekarang?<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>04/12 16:21 WIB</time></div><div class="isi">yang bisa lu bantu maksudnya<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>04/12 16:22 WIB</time></div><div class="isi">Maksudnya hal-hal yang bisa langsung gw <b>bikinin jadi</b>, bukan cuma kasih saran. Ini yang bisa:<br>
+<p class=sp></p>
+<h4>1. Web interaktif (paling gw rekomen)</h4>
+Gw buatin halaman web terus lu dapet <b>link</b> yang bisa dibuka di HP atau laptop, termasuk buat ditunjukin ke guru atau dipresentasiin. Contohnya:<br>
+<ul>
+<li><b>Simulator sel volta</b>: pilih dua logam (Zn, Cu, Mg, Ag, dll), terus muncul animasi elektron mengalir, nilai E°sel, dan mana katoda/anodanya.</li>
+<li><b>Simulator koligatif</b>: geser jumlah zat terlarut, titik beku dan titik didihnya berubah langsung.</li>
+<li><b>Game kuis tata nama senyawa karbon</b>, ada skor dan timernya.</li>
+</ul>
+<h4>2. Slide presentasi</h4>
+Isinya materi, gambar, dan alur presentasi. Bisa dibikin langsung atau lewat Canva (akun Canva lu udah kesambung ke sini).<br>
+<p class=sp></p>
+<h4>3. Poster / infografis</h4>
+Misalnya &quot;Polimer di Sekitar Kita&quot; atau &quot;Cara Kerja Baterai&quot;. Bisa juga dibikin di Canva.<br>
+<p class=sp></p>
+<h4>4. Laporan praktikum</h4>
+Kalau lu milih eksperimen kayak baterai buah atau es krim, gw buatin langkah kerja, daftar alat dan bahan, tabel data, pembahasan, sampai kesimpulannya. Praktikumnya tetep lu yang ngerjain ya, terus tinggal isi data hasil percobaannya.<br>
+<p class=sp></p>
+<h4>5. Naskah video</h4>
+Script video pendek edukasi kimia, lengkap sama hook di awal biar orang nggak langsung skip.<br>
+<p class=sp></p>
+---<br>
+<p class=sp></p>
+Yang <b>nggak</b> bisa gw lakuin: praktikum fisiknya sama ngedit atau ngerekam videonya, itu tetep bagian lu.<br>
+<p class=sp></p>
+Lu mau yang mana? Kalau bingung, gw saranin <b>web simulator sel volta</b>. Bentuknya beda dari tugas temen-temen lain dan lu tinggal kasih link-nya aja.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>04/12 16:23 WIB</time></div><div class="isi">gw kepikiranya yg kaya interaktif gitu kira kira apa ya, web base atau gk aplikasi<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>04/12 16:23 WIB</time></div><div class="isi">Saran gw <b>web-based</b> aja, alasannya:<br>
+<p class=sp></p>
+<ul>
+<li><b>Tinggal kirim link.</b> Guru sama temen bisa buka di HP atau laptop tanpa install apa-apa.</li>
+<li><b>Lebih cepet jadi.</b> Gw bisa bikinin sampai selesai di sini, lu langsung dapet link-nya.</li>
+<li><b>Rasanya tetep kayak aplikasi.</b> Ada tombol, animasi, slider, dan bisa dipakai enak di HP.</li>
+</ul>
+Kalau aplikasi (APK atau Play Store), harus di-build dan di-install dulu, ribet buat dibagiin, dan hasilnya ke guru juga nggak beda.<br>
+<p class=sp></p>
+---<br>
+<p class=sp></p>
+<h4>Ide web interaktif kimia kelas 12</h4>
+<p class=sp></p>
+<b>⚡ 1. Lab Sel Volta Virtual</b> ⭐ <i>rekomendasi</i><br>
+Pilih dua logam, lihat animasi elektron mengalir di kabel, lampu nyala atau nggak, plus nilai E°sel dan notasi selnya. Ada juga mode tantangan, misalnya &quot;susun sel yang tegangannya paling besar!&quot;<br>
+<p class=sp></p>
+<b>🧊 2. Simulator Es Krim Koligatif</b><br>
+Tambahin garam ke es pakai slider, termometer turun, dan es krimnya beku kalau suhunya cukup. Rumus ΔTf dihitung langsung dan muncul di layar.<br>
+<p class=sp></p>
+<b>🔩 3. Lab Korosi</b><br>
+Pilih paku terus taruh di air, air garam, cuka, atau minyak. Geser waktunya (hari 1 sampai 7) dan lihat karatnya muncul, lengkap sama penjelasan reaksinya.<br>
+<p class=sp></p>
+<b>🧬 4. Rakit Molekul Senyawa Karbon</b><br>
+Drag &amp; drop atom C, H, O buat bikin senyawa, nanti nama IUPAC dan golongannya (alkohol, eter, keton, dll) muncul otomatis.<br>
+<p class=sp></p>
+<b>🎮 5. Game &quot;Kimia Rush&quot;</b><br>
+Kuis cepat berwaktu dengan level per bab (redoks, koligatif, senyawa karbon, polimer), plus skor dan leaderboard.<br>
+<p class=sp></p>
+<b>🧪 6. Mini Lab Lengkap (gabungan)</b><br>
+Satu web yang isinya beberapa simulasi sekaligus, kayak &quot;laboratorium virtual kelas 12&quot;. Paling niat, tapi paling banyak kerjaannya.<br>
+<p class=sp></p>
+---<br>
+<p class=sp></p>
+Gw paling rekomen <b>no. 1 (Lab Sel Volta)</b>. Visualnya paling keren, konsepnya inti banget di kelas 12, dan gampang dipresentasiin.<br>
+<p class=sp></p>
+Lu sreg sama yang mana? Kalau udah pilih, kasih tahu juga:<br>
+<ol>
+<li>Tampilannya mau gaya apa, misalnya lucu/kartun, futuristik, atau bersih ala lab?</li>
+<li>Bahasa Indonesia semua kan?</li>
+</ol>
+Abis itu langsung gw bikinin.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>04/12 16:28 WIB</time></div><div class="isi">gw tertarik ke ide 1 dan 4, kira kira fiturnya bakal ada apa dari lu<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>04/12 16:28 WIB</time></div><div class="isi">Ini rancangan fitur buat dua-duanya.<br>
+<p class=sp></p>
+<h4>⚡ Ide 1: Lab Sel Volta Virtual</h4>
+<p class=sp></p>
+<b>Fitur utama</b><br>
+<ul>
+<li><b>Pilih elektroda</b> dari sekitar 10 logam (Li, K, Mg, Al, Zn, Fe, Ni, Pb, Cu, Ag, Au), masing-masing buat sisi kiri dan kanan.</li>
+<li><b>Animasi sel volta</b>: dua gelas larutan, jembatan garam, kabel, dan voltmeter. Elektron kelihatan jalan dari anoda ke katoda, ion dari jembatan garam juga gerak.</li>
+<li><b>Langsung keluar hasilnya</b>:</li>
+<li>Mana anoda (−) dan katoda (+)</li>
+<li>E°sel = E°katoda − E°anoda</li>
+<li>Reaksi setengah sel dan reaksi totalnya</li>
+<li>Notasi sel, contohnya <code>Zn | Zn²⁺ || Cu²⁺ | Cu</code></li>
+<li>Reaksinya spontan atau nggak</li>
+<li><b>Beban yang bisa nyala</b>: lampu LED, kipas kecil, atau jam. LED butuh sekitar 1,8V, jadi kalau tegangannya kurang, nggak nyala.</li>
+<li><b>Rangkai seri</b>: tambah jumlah sel biar tegangan naik dan beban yang lebih berat bisa nyala.</li>
+</ul>
+<b>Fitur bonus</b><br>
+<ul>
+<li><b>Mode tantangan</b>, misalnya &quot;Nyalain kipas pakai sel sesedikit mungkin&quot; atau &quot;Cari pasangan dengan E°sel terbesar&quot;.</li>
+<li><b>Deret Volta interaktif</b>: tabel potensial reduksi standar yang ke-highlight sesuai logam yang dipilih.</li>
+<li><b>Elektroda berubah seiring waktu</b>: anoda makin tipis, katoda makin tebal.</li>
+</ul>
+<h4>🧬 Ide 4: Rakit Molekul Senyawa Karbon</h4>
+<p class=sp></p>
+<b>Fitur utama</b><br>
+<ul>
+<li><b>Kanvas rakit</b>: atom C, H, dan O di-drag ke kanvas, terus disambung pakai ikatan tunggal atau rangkap.</li>
+<li><b>Cek valensi otomatis</b>: kalau C belum punya 4 ikatan, atomnya jadi merah.</li>
+<li><b>Identifikasi otomatis</b>:</li>
+<li>Nama IUPAC, contohnya <i>2-propanol</i> atau <i>etil etanoat</i></li>
+<li>Golongannya: alkana, alkena, alkohol, eter, aldehid, keton, asam karboksilat, ester</li>
+<li>Rumus molekul dan massa molekul relatif (Mr)</li>
+<li><b>Highlight gugus fungsi</b>, misalnya –OH bercahaya kalau senyawanya alkohol.</li>
+<li><b>Info senyawa</b>: kegunaannya di kehidupan sehari-hari, misalnya etanol buat hand sanitizer atau aseton buat penghapus kutek.</li>
+</ul>
+<b>Fitur bonus</b><br>
+<ul>
+<li><b>Mode misi</b>, misalnya &quot;Rakit senyawa C₃H₈O yang termasuk eter!&quot;, biar ngajarin konsep isomer.</li>
+<li><b>Contoh siap pakai</b>: klik &quot;Etanol&quot; terus molekulnya langsung kerakit.</li>
+</ul>
+⚠️ <b>Batasan yang jujur:</b> penamaan otomatisnya gw batasin sampai sekitar 8 atom C dan gugus fungsi utama yang ada di materi kelas 12. Kalau molekulnya kerumitan, misalnya bercabang banyak plus dua gugus fungsi, bakal muncul pesan &quot;senyawa di luar cakupan&quot;. Ini biar namanya nggak pernah salah.<br>
+<p class=sp></p>
+---<br>
+<p class=sp></p>
+<h4>Pilihan lu</h4>
+<ol>
+<li><b>Bikin dua-duanya, digabung</b> jadi satu web &quot;Lab Kimia Virtual Kelas 12&quot; dengan dua menu. Paling keren, tapi butuh waktu lebih lama.</li>
+<li><b>Pilih satu aja</b>, terus dibikin sedetail mungkin.</li>
+</ol>
+Terus satu lagi: <b>gaya tampilannya</b> mau kayak apa?<br>
+<ul>
+<li>🔬 Bersih ala lab modern, putih dan rapi</li>
+<li>🌌 Futuristik/neon, gelap dan glowing</li>
+<li>🎨 Lucu/kartun, warna-warni</li>
+</ul>
+Kasih tahu pilihan lu, nanti langsung gw kerjain.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>04/12 16:30 WIB</time></div><div class="isi">menarik tapi tambahin lagi coba, keknya bakal dua duanya gw buat, tampilannya kalo bisa kek lab aja, kasih gw dulu rencana kongrit sama pertanyaan sebelum eksekusi, jangan lupa nanti pake skill anatomy<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>04/12 16:31 WIB</time></div><div class="isi">Oke, ini rencana lengkapnya plus fitur tambahan. Belum gw eksekusi sampai lu jawab pertanyaan di bawah.<br>
+<p class=sp></p>
+<blockquote>⚠️ <b>Soal &quot;skill anatomy&quot;:</b> di sini nggak ada skill dengan nama itu. Yang ada dan nyambung sama proyek ini ada dua: <b>frontend-design</b> (buat tampilan yang niat, nggak kelihatan template) sama <b>brainstorming</b> (yang lagi gw pakai sekarang buat nyusun rencana). Maksud lu salah satu dari itu bukan? Atau ada skill lain yang lu lihat di tempat lain?</blockquote>
+<p class=sp></p>
+---<br>
+<p class=sp></p>
+<h4>🧪 Konsep: &quot;Lab Kimia Virtual Kelas 12&quot;</h4>
+<p class=sp></p>
+Satu website, satu link, isinya <b>2 ruang lab</b>. Gaya tampilannya kayak lab beneran: meja lab abu-abu terang, alat gelas digambar rapi, label kayak stiker inventaris lab, dan font angka ala layar alat ukur.<br>
+<p class=sp></p>
+<p class=sp></p><pre><code>┌─────────────────────────────────────────┐
+│  LAB KIMIA VIRTUAL · Kelas 12           │
+├─────────────────────────────────────────┤
+│  [⚡ Lab Elektrokimia]  [🧬 Lab Organik]  │
+│  📓 Buku Catatan Lab   🎓 Mode Presentasi │
+└─────────────────────────────────────────┘
+</code></pre><p class=sp></p>
+<p class=sp></p>
+<h4>⚡ Ruang 1: Lab Elektrokimia (Sel Volta)</h4>
+<p class=sp></p>
+<b>Inti</b><br>
+<ul>
+<li>Pilih 2 logam dari 11 pilihan, lalu muncul animasi sel volta (elektron, ion, jembatan garam)</li>
+<li>Voltmeter digital, anoda/katoda, E°sel, reaksi setengah sel, notasi sel, spontan atau tidak</li>
+<li>Beban LED, kipas, dan jam yang cuma nyala kalau tegangannya cukup</li>
+<li>Rangkai sel secara seri</li>
+<li>Deret Volta interaktif</li>
+</ul>
+<b>Tambahan baru</b><br>
+<ul>
+<li>🔄 <b>Mode Elektrolisis</b>: kebalikan dari sel volta. Ada sumber listrik luar, terus lihat hasil di katoda dan anoda, misalnya penyepuhan tembaga</li>
+<li>🍋 <b>Mode Baterai Buah</b>: lemon, kentang, apel sebagai elektrolit, buat jembatan ke praktikum dunia nyata</li>
+<li>🔩 <b>Proteksi katodik</b>: kenapa pipa besi dililit Mg/Zn biar nggak karatan</li>
+<li>⏱️ <b>Elektroda berubah seiring waktu</b>: anoda menipis, katoda menebal</li>
+<li>🎯 <b>Mode tantangan</b>, 5 misi</li>
+</ul>
+<h4>🧬 Ruang 2: Lab Organik (Rakit Molekul)</h4>
+<p class=sp></p>
+<b>Inti</b><br>
+<ul>
+<li>Drag &amp; drop atom C, H, O, cek valensi, ikatan tunggal/rangkap</li>
+<li>Nama IUPAC otomatis, golongan, rumus molekul, Mr</li>
+<li>Highlight gugus fungsi, kegunaan senyawa, contoh siap pakai</li>
+<li>Mode misi isomer</li>
+</ul>
+<b>Tambahan baru</b><br>
+<ul>
+<li>🔍 <b>Pencari isomer</b>: masukkan C₃H₈O, keluar semua isomernya (alkohol dan eter)</li>
+<li>⚗️ <b>Meja reaksi</b>: oksidasi alkohol jadi aldehid/keton/asam, esterifikasi jadi ester beraroma (pisang, nanas)</li>
+<li>🧪 <b>Uji identifikasi</b>: Tollens (cermin perak), Fehling (endapan merah bata), dan uji iodoform, lengkap dengan animasi tabung reaksi. Ini sering keluar di ujian</li>
+<li>🔁 <b>Ganti tampilan rumus</b>: struktur lengkap, rumus kondensat, atau kerangka garis</li>
+</ul>
+<h4>📓 Fitur bersama</h4>
+<ul>
+<li><b>Buku Catatan Lab</b>: semua percobaan tercatat otomatis dan bisa diunduh jadi tabel (lumayan buat bahan laporan)</li>
+<li><b>Mode Presentasi</b>: layar penuh dengan teks besar, enak buat di proyektor</li>
+<li><b>Kuis singkat</b> di akhir tiap ruang</li>
+<li><b>Responsif di HP</b></li>
+</ul>
+<h4>🛠️ Cara gw bikinnya (keputusan gw, boleh dikoreksi)</h4>
+<ul>
+<li>Web biasa (HTML/CSS/JS), di-publish jadi <b>link pribadi</b> yang bisa lu share sendiri</li>
+<li>Urutannya: Ruang 1, terus Ruang 2, terus fitur bersama, terus gw cek tampilannya di ukuran laptop dan HP. Abis itu lu kasih masukan dan gw revisi</li>
+</ul>
+---<br>
+<p class=sp></p>
+<h4>❓ Pertanyaan sebelum eksekusi</h4>
+<p class=sp></p>
+<ol>
+<li><b>Nanti dipakainya gimana?</b> Lu presentasiin di depan kelas, atau guru dan temen nyobain sendiri lewat link? Ini ngaruh ke apa yang diutamain: mode presentasi atau panduan langkah demi langkah.</li>
+<li><b>Deadline kapan?</b> Fitur tambahannya banyak. Kalau mepet, gw prioritasin fitur inti dulu.</li>
+<li><b>Ada fitur tambahan yang mau dibuang, atau malah ada ide lain dari lu?</b></li>
+<li><b>Perlu nama lu, kelompok, atau sekolah</b> ditaruh di halaman depan?</li>
+<li><b>Soal &quot;skill anatomy&quot;</b> di atas, maksud lu yang mana?</li>
+</ol></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>04/12 16:33 WIB</time></div><div class="isi">📷 (mengirim screenshot)<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>04/12 16:33 WIB</time></div><div class="isi"><ol>
+<li>kalo bisa nyobain sendiri lewat link, tapi gw gk mau biaya buat website jadi kalo gk bisa ya lu pikirin opsinya</li>
+<li>nyantai saja</li>
+<li>aman</li>
+<li>Raden Rezky Alifiano Khalfani XII- I sama logo sman 5 bandung</li>
+<li>git clone <a href="https://github.com/wheresryan22/anatomy">https://github.com/wheresryan22/anatomy</a> ~/.claude/skills/anatomy</li>
+</ol></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>04/12 16:33 WIB</time></div><div class="isi">📷 (mengirim screenshot)<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>04/12 16:34 WIB</time></div><div class="isi">Udah gw pasang skill <b>anatomy</b>-nya dan gw baca isinya. Ternyata pas banget buat proyek ini. Skill itu khusus bikin <b>gambar isometrik interaktif berbentuk alat fisik yang detail</b>, kayak alat lab di atas meja. Jadi sel volta-nya nanti bakal kelihatan kayak rangkaian alat beneran (gelas kimia, elektroda, voltmeter jarum, kabel), bukan kotak-kotak sama panah doang. Skill itu juga punya fitur upload ke galeri publik milik pembuatnya. Fitur itu <b>nggak gw pakai</b> kecuali lu minta.<br>
+<p class=sp></p>
+Logonya juga udah gw terima. Nanti di halaman depan ada logo SMAN 5 Bandung + <b>&quot;Raden Rezky Alifiano Khalfani · XII-I&quot;</b>. Gw tambahin juga tulisan kecil &quot;Proyek tugas Kimia&quot; biar jelas ini karya siswa, bukan situs resmi sekolah.<br>
+<p class=sp></p>
+---<br>
+<p class=sp></p>
+<h4>Soal hosting gratis</h4>
+<p class=sp></p>
+Biar orang bisa nyobain lewat link tanpa bayar, ini opsinya:<br>
+<p class=sp></p>
+<table>
+<tr><th>Opsi</th><th>Biaya</th><th>Kelebihan</th><th>Kekurangan</th></tr>
+<tr><td><b>A. GitHub Pages</b> ⭐</td><td>Gratis</td><td>Link-nya permanen dan publik (misal <code>namalu.github.io/lab-kimia</code>), siapa aja bisa buka</td><td>Perlu akun GitHub, dan lu upload sekali (nanti gw pandu langkah demi langkah)</td></tr>
+<tr><td><b>B. Netlify Drop</b></td><td>Gratis</td><td>Paling gampang, tinggal drag folder ke netlify.com/drop</td><td>Link-nya acak, dan perlu daftar akun biar nggak kehapus</td></tr>
+<tr><td><b>C. Link Claude (artifact)</b></td><td>Gratis</td><td>Gw bisa langsung kasih link, nggak perlu ngapa-ngapain</td><td>Awalnya cuma lu yang bisa buka. Bisa dibuka orang lain atau nggak tergantung pengaturan berbagi di akun Claude lu, dan itu nggak bisa gw atur dari sini</td></tr>
+</table>
+<p class=sp></p>
+<b>Saran gw:</b> selama proses bikin pakai <b>C</b> buat preview, karena lu bisa lihat dan kasih revisi dengan cepat. Begitu final, kita taruh di <b>A (GitHub Pages)</b> biar link-nya permanen dan bisa dibuka guru sama temen-temen.<br>
+<p class=sp></p>
+---<br>
+<p class=sp></p>
+<h4>Dua pertanyaan biar bisa lanjut</h4>
+<ol>
+<li><b>Setuju sama alur itu</b> (preview di Claude, final di GitHub Pages)?</li>
+<li><b>Lu udah punya akun GitHub?</b> Kalau belum, gratis kok, nanti gw kasih langkahnya. Kalau udah punya, nanti repo-nya bisa disambungin ke sini biar gw yang upload langsung.</li>
+</ol>
+Abis lu jawab, gw tulis dokumen desain final (rangkuman semua fitur + tampilan) buat lu cek sekali. Setelah lu oke, baru gw mulai bikin.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>04/12 16:36 WIB</time></div><div class="isi">1.gas<br>
+<p class=sp></p>
+<ol>
+<li>udah</li>
+</ol></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>04/12 16:37 WIB</time></div><div class="isi">Dokumen desainnya udah jadi. Isinya rangkuman semua yang kita obrolin: tujuan, tampilan, fitur dua ruang lab, fitur bersama, dan urutan kerjanya. File-nya ada di <code>/home/user/lab-kimia/docs/design.md</code>. Logo lu juga udah gw simpan di folder proyek.<br>
+<p class=sp></p>
+Pengerjaannya gw bagi dua fase:<br>
+<ul>
+<li><b>Fase 1 (inti):</b> sel volta + rakit molekul. Ini yang dikerjain duluan, dan tiap ruang selesai langsung gw kasih preview buat lu koreksi.</li>
+<li><b>Fase 2 (tambahan):</b> elektrolisis, baterai buah, uji Tollens/Fehling, pencari isomer, kuis, dan lainnya.</li>
+</ul>
+Ada beberapa hal yang gw putusin sendiri. Tolong cek pas baca, siapa tahu lu nggak setuju:<br>
+<ol>
+<li><b>Molekul dirakit di tampilan 2D</b>, biar gampang di-drag pakai jari di HP. Gaya isometrik dari skill anatomy dipakai buat alat lab dan tabung reaksinya.</li>
+<li><b>Ada tombol &quot;lengkapi H otomatis&quot;</b>, jadi lu nggak perlu naruh atom H satu-satu.</li>
+<li><b>Nilai baterai buah ditandai &quot;perkiraan&quot;</b>, karena nilai aslinya beda-beda tergantung buahnya, jadi nggak ada angka standarnya.</li>
+<li><b>Data Buku Catatan Lab cuma tersimpan di browser</b> masing-masing orang dan nggak dikirim ke mana pun.</li>
+<li><b>Kuis masuk Fase 2.</b></li>
+</ol>
+Kalau udah oke, bilang <b>&quot;oke, gas&quot;</b> dan gw mulai bikin kerangka website plus Ruang 1. Kalau ada yang mau diubah, kasih tahu aja.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 05:58 WIB</time></div><div class="isi">tambahin fitur tutorial dan mulai buat<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 05:58 WIB</time></div><div class="isi">I&#x27;m using the writing-plans skill to create the implementation plan. Karena lu udah bilang &quot;mulai buat&quot;, rencananya gw bikin ringkas lalu langsung gw kerjain sendiri di sesi ini.<br>
+<p class=sp></p>
+Rencana tersimpan di <code>/home/user/lab-kimia/docs/plans/2026-12-04-fase1-kerangka-ruang1.md</code>. Sekarang mulai Task 1: model kimia sel volta + tesnya.<br>
+<p class=sp></p>
+Tes dulu (TDD):<br>
+<p class=sp></p>
+Semua 11 tes lulus. Perbaiki script tes lalu commit.<br>
+<p class=sp></p>
+Model beres. Sekarang gambar isometrik sel voltanya. Gw cek dulu API tabung (buat jembatan garam) dan lathe (buat bagian bulat).<br>
+<p class=sp></p>
+Sekarang CSS khusus buat kaca, larutan, layar LCD, dan aliran elektron, lalu halaman uji buat screenshot.<br>
+<p class=sp></p>
+Gambarnya udah kebaca sebagai alat lab beneran. LED-nya juga udah bisa nyala merah. Sekarang kerangka website-nya: halaman depan, Ruang 1, Buku Catatan, dan tutorial.<br>
+<p class=sp></p>
+Sekarang modul JavaScript-nya: Buku Catatan, tutorial, dan router.<br>
+<p class=sp></p>
+Sekarang Ruang 1: pengatur gambar dan panel kontrolnya.<br>
+<p class=sp></p>
+Sekarang router, halaman depan, dan skrip build yang menggabungkan semuanya jadi satu file <code>index.html</code>.<br>
+<p class=sp></p>
+Build berhasil (230 KB, satu file). Sekarang screenshot halaman depan dan Ruang 1 di laptop dan HP, plus cek error di konsol.<br>
+<p class=sp></p>
+Ketemu bug: tur halaman depan masih muncul walaupun pengguna udah pindah ke Ruang 1. Penyebabnya, timer tur nggak ngecek ulang halaman yang lagi dibuka. Gw perbaiki.<br>
+<p class=sp></p>
+Di HP sudah rapi. Commit dulu, lalu gw publish preview-nya.<br>
+<p class=sp></p>
+Tes alur Buku Catatan: catat percobaan → buka buku → hapus dua kali klik.<br>
+<p class=sp></p>
+Semua fitur jalan. Commit, lalu publish preview.<br>
+<p class=sp></p>
+Preview <b>Fase 1</b> udah jadi dan bisa langsung lu coba di sini: <a href="https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW">https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW</a><br>
+<p class=sp></p>
+Link ini masih <b>pribadi</b>, jadi cuma lu yang bisa buka. Nanti versi finalnya kita taruh di GitHub Pages biar bisa dibuka siapa aja.<br>
+<p class=sp></p>
+<b>Yang udah jalan:</b><br>
+<ul>
+<li><b>Halaman depan</b> ada logo SMAN 5 Bandung + &quot;Raden Rezky Alifiano Khalfani · XII-I&quot;, kartu Ruang 1 (siap dicoba), dan Ruang 2 (bertanda &quot;segera hadir&quot;).</li>
+<li><b>Ruang 1: Lab Sel Volta</b> dengan gambar isometrik meja lab dari skill anatomy: dua gelas kimia, elektroda, jembatan garam, voltmeter jarum + layar digital, dan papan beban. Ada 11 logam yang bisa dipilih. Warna larutannya ikut berubah (CuSO₄ biru, NiSO₄ hijau), elektron kuning jalan di kabel dari anoda ke katoda, dan ion jalan di jembatan garam. LED nyala merah, kipas berputar, jam nyala, tapi cuma kalau tegangannya cukup.</li>
+<li><b>Panel hasil</b> nampilin anoda/katoda, perhitungan E°sel, reaksi setengah sel, reaksi total yang udah disetarakan (misalnya 2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu), notasi sel, dan peringatan untuk Li/K/Al.</li>
+<li><b>Tambahan kecil yang edukatif:</b> kalau anodanya di kanan, voltmeter baca <b>negatif</b>, sama kayak voltmeter asli yang kabelnya kepasang terbalik. Tombol ⇄ buat nuker posisinya.</li>
+<li><b>Tutorial terpandu</b> muncul otomatis pas pertama buka, dan bisa diulang lewat tombol ❓. Halaman yang dibahas langsung disorot.</li>
+<li><b>Buku Catatan Lab</b> (catat, lihat tabel, salin, hapus) dan <b>Mode Presentasi</b> (layar penuh, huruf besar).</li>
+</ul>
+<b>Yang udah gw cek:</b><br>
+<ul>
+<li>11 tes perhitungan kimia lulus, termasuk penyetaraan reaksi dan kasus logam yang sama.</li>
+<li>Alur catat → lihat → hapus → tutorial udah gw coba di browser dan berjalan normal.</li>
+<li>Di layar laptop dan HP nggak ada error dan nggak ada yang kepotong ke samping.</li>
+</ul>
+<b>Yang belum bisa:</b> tombol <b>Unduh CSV</b> nggak berfungsi di preview Claude, karena di sini unduhan diblokir. Di GitHub Pages nanti bakal jalan normal. Sementara pakai <b>Salin tabel</b> dulu, terus tempel di Excel atau Word.<br>
+<p class=sp></p>
+File proyeknya ada di <code>/home/user/lab-kimia/</code> (hasil akhirnya <code>dist/index.html</code>).<br>
+<p class=sp></p>
+Coba dulu deh, terus kasih tahu kalau ada yang mau diubah, misalnya tampilan, teks, atau fitur. Kalau udah oke, gw lanjut ke <b>Ruang 2 (Lab Organik)</b>.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 07:07 WIB</time></div><div class="isi">mulusin lagi dulu kemudian tambahkan animasi katoda dan anoda yang bertambah dan habis, dan lu pikirin lagi ide lagi<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 07:07 WIB</time></div><div class="isi">Gw mulai dari ngecek gambar dari dekat (zoom 2×) buat nyari bagian yang belum mulus. Ini cara cek yang dianjurin skill anatomy.<br>
+<p class=sp></p>
+Sekarang panel kontrol waktunya di UI. Gw baca dulu kondisi <code>ui.js</code> sekarang:<br>
+<p class=sp></p>
+Gw tulis modul panel waktu + grafik massa terpisah, lalu sambungin ke <code>ui.js</code>.<br>
+<p class=sp></p>
+Tambahan kecil: toast di belakang dialog Buku Catatan tadi ketutup, sekarang gw bikin muncul di atasnya. Abis itu tes animasinya di tengah reaksi dan pas reaksi berhenti.<br>
+<p class=sp></p>
+Rapi di HP. Commit lalu update preview-nya.<br>
+<p class=sp></p>
+Udah gw kerjain dua-duanya: perapian visual dan animasi elektroda. Preview-nya udah diperbarui di link yang sama: <a href="https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW">https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW</a><br>
+<p class=sp></p>
+<h4>⚡ Animasi anoda habis dan katoda bertambah</h4>
+Ada panel baru <b>&quot;Reaksi berjalan · Hukum Faraday&quot;</b> di bawah gambar:<br>
+<ul>
+<li>Tombol <b>▶ Jalankan / ⏸ Jeda / ↺ Ulang</b> dan slider waktu buat maju-mundur.</li>
+<li>Di gambar, <b>anoda menipis</b> dan ujung bawahnya terkikis sampai habis. <b>Katoda menebal</b> karena logamnya mengendap. Warna larutan CuSO₄ juga <b>memudar</b> waktu ion Cu²⁺-nya terpakai.</li>
+<li>Angkanya dihitung pakai <b>Hukum Faraday</b> dengan asumsi arus 1 A, elektroda 5 g, dan larutan 100 mL 1 M. Contohnya Zn–Cu: Zn habis setelah ±4 jam 6 menit, dan Cu bertambah ±4,86 g.</li>
+<li><b>Kalau reaksinya berhenti</b>, tegangan jadi 0 V, elektronnya berhenti jalan, dan LED mati. Simulasi juga ngasih tahu penyebabnya. Contohnya Mg–Ag: yang habis duluan <b>ion Ag⁺</b>, bukan anodanya, jadi Mg masih sisa 3,78 g. Ini bagus buat bahan diskusi di kelas.</li>
+<li>Ada <b>grafik massa vs waktu</b> yang ikut bergerak.</li>
+<li>Hasil pencatatan ke Buku Catatan sekarang ikut menyimpan waktu dan Δm.</li>
+</ul>
+<h4>✨ Yang dimulusin</h4>
+<ul>
+<li>Bibir belakang gelas sekarang digambar di belakang elektroda, nggak nutupin lagi.</li>
+<li>Titik ion merah dan biru di jembatan garam dipisah jalurnya.</li>
+<li>Kabel beban dipindah biar nggak motong layar voltmeter.</li>
+<li>Larutan dibikin lebih bening, warna logam dan larutan berganti pelan-pelan, dan angka di layar besar menghitung naik/turun.</li>
+<li><b>Kecepatan elektron sekarang ikut tegangan:</b> makin besar E°sel, makin cepat jalannya.</li>
+<li>Halaman muncul dengan transisi halus, dan toast sekarang kelihatan di atas Buku Catatan.</li>
+</ul>
+<b>Yang udah dicek:</b> ada 16 tes kimia dan semuanya lulus. Salah satunya nangkep bug grafik yang garisnya datar, dan itu udah gw benerin. Di layar laptop dan HP nggak ada error dan nggak ada yang kepotong.<br>
+<p class=sp></p>
+<h4>💡 Ide tambahan</h4>
+<b>Rekomendasi gw (3 teratas):</b><br>
+<ol>
+<li><b>📄 Laporan Praktikum Otomatis.</b> Data dari Buku Catatan langsung disusun jadi laporan: tujuan, alat &amp; bahan, tabel data, pembahasan, kesimpulan. Bisa dicetak atau disimpan PDF dari GitHub Pages. Ini paling ngebantu nilai tugas lu.</li>
+<li><b>🔄 Mode Elektrolisis.</b> Lanjutan alami dari Faraday: penyepuhan tembaga, elektrolisis NaCl/KI/air. Masih bisa pakai meja lab yang sama.</li>
+<li><b>📱 QR code di halaman depan.</b> Pas presentasi, temen-temen tinggal scan buat buka link-nya di HP masing-masing.</li>
+</ol>
+<b>Ide lain:</b><br>
+<ol>
+<li><b>🔋 Bandingkan dengan baterai asli</b>: baterai AA 1,5 V, aki 12 V (6 sel × 2 V), baterai HP 3,7 V. Contohnya: &quot;butuh berapa sel Zn–Cu buat nyamain baterai HP?&quot;</li>
+<li><b>🎯 Mode tantangan + skor</b>, misalnya &quot;nyalakan kipas dengan sel paling sedikit&quot;, lengkap dengan bintang dan sertifikat kecil.</li>
+<li><b>🔩 Lab Korosi mini</b>: paku di air, air garam, dan cuka, plus proteksi katodik pakai Mg/Zn.</li>
+<li><b>💡 &quot;Tahukah kamu?&quot;</b>: fakta kimia singkat, misalnya Volta bikin baterai pertama tahun 1800.</li>
+<li><b>🌙 Mode gelap &quot;lab malam&quot;</b>: skill anatomy udah punya tema gelapnya.</li>
+</ol>
+Mau gw tambahin yang mana? Atau langsung lanjut ke <b>Ruang 2 (Lab Organik)</b> dulu?<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 07:24 WIB</time></div><div class="isi">2 dan 3 gas <br>
+4, 5, 6, 7, 8 gas<br>
+animasi logam hilang dan bertambahnya mulusin lagi jangan langsung ngotak gitu aja, dikit dikit kayak terkikis<br>
+<p class=sp></p>
+tambahin juga mode yang pake buah<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 07:24 WIB</time></div><div class="isi">Ini kerjaan yang cukup besar, jadi gw catat dulu tugasnya biar progresnya kelihatan, terus kerjain satu per satu.<br>
+<p class=sp></p>
+Catat tambahan ini di dokumen desain, lalu mulai Task 1.<br>
+<p class=sp></p>
+<b>Task 2:</b> mode gelap, kartu &quot;Tahukah kamu?&quot;, dan perbandingan dengan baterai asli. Gw cek dulu warna-warna yang masih ditulis langsung di CSS biar bisa ikut tema gelap.<br>
+<p class=sp></p>
+Lagi lanjut Task #2: mode gelap, kartu &quot;Tahukah kamu?&quot;, dan perbandingan baterai asli. Sekarang aku pasang ke halaman.<br>
+<p class=sp></p>
+Tambah varian screenshot gelap, lalu cek.<br>
+<p class=sp></p>
+Mode gelap beranda jalan. Screenshot volta masih terang karena pindah hash tidak memuat ulang halaman (itu masalah alat screenshot, bukan situsnya), jadi aku tambahkan reload.<br>
+<p class=sp></p>
+Mode gelap rapi. Commit dulu, lalu masuk Task #3 (tab mode + Baterai Buah).<br>
+<p class=sp></p>
+Mulai Task #3: tab mode di Ruang Elektrokimia + Mode Baterai Buah. Aku cek dulu cara gambar volta dibangun supaya buah memakai gaya yang sama.<br>
+<p class=sp></p>
+Sekarang model kimia Baterai Buah dulu (pakai tes), baru gambarnya.<br>
+<p class=sp></p>
+Now the fruit figure builder (runs in the browser using the same kit).<br>
+<p class=sp></p>
+Sedang merapikan gambar Baterai Buah: bentuk dan tata letak sudah benar, tinggal garis putih aneh di kulit buah.<br>
+<p class=sp></p>
+Gambar buah sudah bagus. Sekarang halaman Baterai Buah + tab mode.<br>
+<p class=sp></p>
+Now the Baterai Buah page itself.<br>
+<p class=sp></p>
+Ketemu bug kecil dari penggantian warna kemarin (<code>var(--surface)8e6</code>). Aku cek semua yang serupa.<br>
+<p class=sp></p>
+Sekarang router: tiap pindah halaman pakai <code>&lt;main&gt;</code> baru (supaya listener lama tidak menumpuk — tadi aku temukan bug: bolak-balik beranda→volta bikin tombol ⇄ jalan dua kali).<br>
+<p class=sp></p>
+Bentuk lemon masih bergerigi karena profilnya kasar. Aku ganti dengan profil halus (rumus) dan 64 titik.<br>
+<p class=sp></p>
+Lemon sudah mirip lemon. Coba haluskan tepi bayangannya.<br>
+<p class=sp></p>
+Jauh lebih halus. Cek ukuran &amp; kecepatan bangunnya, karena dibuat di browser (penting untuk HP).<br>
+<p class=sp></p>
+Terlalu berat (±440 KB). Karena proyeksi isometrik linear, satu buah cukup digambar sekali lalu digeser untuk buah lain, plus disimpan di cache.<br>
+<p class=sp></p>
+Di HP penjelasan muncul sebelum pengaturan; aku pindahkan ke bawah, lalu commit.<br>
+<p class=sp></p>
+Baterai Buah selesai dan di-commit. Lanjut Task #4: Mode Elektrolisis — mulai dari model kimianya (dengan tes), lalu gambar tabung U.<br>
+<p class=sp></p>
+Model elektrolisis lulus semua tes (Faraday, STP 22,4 L, H₂:O₂ = 2:1). Sekarang gambar: tabung U, elektroda karbon, catu daya DC.<br>
+<p class=sp></p>
+Elektrolisis: gambar tabung U sudah jadi; sedang memperbaiki urutan gambar kabel merah (harus lewat di belakang tabung).<br>
+<p class=sp></p>
+Gambar elektrolisis beres. Sekarang halaman &amp; kontrolnya (larutan, arus, indikator PP, waktu).<br>
+<p class=sp></p>
+Elektrolisis jalan di desktop, gelap, dan HP. Commit.<br>
+<p class=sp></p>
+Task #5: Lab Korosi. Model dulu: 6 tabung (udara kering, air mendidih+minyak, air, air garam, paku+Mg, paku+Cu), lalu gambar rak tabung reaksi.<br>
+<p class=sp></p>
+Rak korosi terlihat bagus. Satu perbaikan urutan: tiang kanan rak harus di depan tabung 6.<br>
+<p class=sp></p>
+Sekarang halaman Korosi.<br>
+<p class=sp></p>
+Lab Korosi berfungsi. Sedikit perbesar gambar (alas dipersempit), lalu commit.<br>
+<p class=sp></p>
+Korosi selesai. Task #6: Mode Tantangan — misi yang dicek otomatis dari tiap mode, bintang tersimpan, dan sertifikat bernama. Cek dulu titik-titik di mode volta tempat aku pasang &quot;laporan&quot; misi.<br>
+<p class=sp></p>
+Sekarang tes kecil untuk memastikan tiap misi memang bisa diselesaikan dengan model sungguhan.<br>
+<p class=sp></p>
+Semua misi terbukti bisa diselesaikan. Sekarang halaman Tantangan + sertifikat.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 07:51 WIB</time></div><div class="isi">📷 (mengirim screenshot)<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 07:51 WIB</time></div><div class="isi">Tantangan + sertifikat berfungsi (7 misi terdeteksi otomatis dalam alur uji). Commit, lalu Task #7: QR code.<br>
+<p class=sp></p>
+Pastikan QR-nya benar-benar bisa dipindai (decode ulang dari gambar).<br>
+<p class=sp></p>
+QR terbaca dengan benar. Sekarang cek akhir semua halaman (terang, gelap, HP).<br>
+<p class=sp></p>
+Semua bersih: 35 tes lulus, tanpa error konsol, tanpa overflow. Perbarui catatan desain, commit, lalu publish ke artifact preview.<br>
+<p class=sp></p>
+Semua fitur yang kamu minta sudah jadi dan preview-nya sudah diperbarui: <b><a href="https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW">https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW</a></b><br>
+<p class=sp></p>
+<b>Yang baru:</b><br>
+<ul>
+<li><b>Ruang Elektrokimia sekarang punya 5 tab:</b> Sel Volta · Baterai Buah · Elektrolisis · Korosi · Tantangan.</li>
+<li>🍋 <b>Baterai Buah:</b> pilih lemon, kentang, atau apel. Anodanya bisa seng, magnesium, atau paku besi, dan buahnya bisa 1–4 dirangkai seri. LED menyala redup karena arus dari buah cuma sekitar 1 mA. Kipas tidak akan berputar walaupun tegangannya sudah ≥ 3 V, dan ada penjelasan kenapa begitu. Semua nilainya ditandai <b>perkiraan</b>.</li>
+<li>🔋 <b>Elektrolisis:</b> pakai tabung U dan catu daya DC, dengan pilihan CuSO₄, NaCl, KI, Na₂SO₄, dan penyepuhan sendok besi. Yang kelihatan: gelembung gas, endapan tembaga, I₂ coklat, gas Cl₂ kuning-hijau, dan fenolftalein yang jadi merah muda. Jumlah zat yang terbentuk dihitung dengan Hukum Faraday dan bisa diatur arusnya. Untuk tiap larutan ada alasan kenapa zat itu yang bereaksi di katoda dan anoda.</li>
+<li>🔩 <b>Korosi:</b> rak berisi 6 tabung reaksi dengan slider hari 0–7, dan karatnya muncul sedikit demi sedikit. Ada tabel ringkasan, reaksi korosi, dan cara mencegahnya. Tabung paku + Mg menunjukkan proteksi katodik.</li>
+<li>🏆 <b>Tantangan:</b> ada 12 misi yang dicek otomatis waktu kamu bereksperimen, masing-masing sampai 3 bintang. Setelah 6 misi selesai, kamu bisa bikin <b>sertifikat bernama</b> yang bisa dicetak atau disimpan jadi PDF. Cetaknya kemungkinan baru bisa setelah situsnya online, karena di preview Claude bisa saja diblokir.</li>
+<li><b>Fitur lain:</b> 🌙 mode gelap (pilihannya diingat), kartu &quot;Tahukah kamu?&quot; berisi 18 fakta, perbandingan dengan baterai asli (AA, HP, power bank, aki), tutorial untuk setiap mode, dan kartu QR di beranda.</li>
+</ul>
+<b>Perbaikan bug:</b><br>
+<ul>
+<li>Bolak-balik antara beranda dan Sel Volta bikin tombol ⇄ jalan dua kali, jadi posisinya tidak tertukar. Sudah diperbaiki.</li>
+<li>Warna latar kotak peringatan sempat rusak setelah perubahan warna untuk mode gelap. Sudah dibetulkan.</li>
+</ul>
+Ada 35 tes otomatis untuk perhitungan kimia dan untuk memastikan semua misi memang bisa diselesaikan, dan semuanya lulus. Aku juga sudah cek tampilan terang, gelap, dan HP: tidak ada error.<br>
+<p class=sp></p>
+<b>Yang perlu kamu tahu:</b><br>
+<ul>
+<li><b>QR code belum menampilkan kode.</b> Di preview, kartunya masih kosong karena alamat situsnya belum ada. QR-nya sudah kutes dan bisa dipindai dengan benar. Begitu situsnya ada di GitHub Pages, QR muncul sendiri. Kalau mau alamatnya pasti, aku isi di kode.</li>
+<li>Di preview Claude, tombol <b>&quot;Unduh CSV&quot;</b> di Buku Catatan tidak berfungsi karena viewer-nya memang tidak mengizinkan download. Pakai <b>&quot;Salin tabel&quot;</b> dulu. Di GitHub Pages nanti tombol unduhnya jalan normal.</li>
+</ul>
+Mau lanjut ke <b>Ruang 2: Lab Organik</b>, atau mau upload ke GitHub Pages dulu? Kalau mau upload, kabari username GitHub kamu dan nama repo yang kamu mau (misalnya <code>lab-kimia</code>).<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 08:01 WIB</time></div><div class="isi">oke lanjut<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 08:08 WIB</time></div><div class="isi">Lanjut ke <b>Ruang 2: Lab Organik</b>. Aku mulai dari bagian paling penting dulu: mesin penamaan IUPAC beserta tesnya, baru setelah itu kanvas rakit molekulnya.<br>
+<p class=sp></p>
+Mesin penamaannya sudah lulus 77 kasus uji: alkana sampai ester, nama trivial, dan kasus di luar cakupan. Sekarang aku buat kanvas rakit molekulnya.<br>
+<p class=sp></p>
+Sekarang CSS-nya, plus menyambungkan ruang baru ini ke router dan beranda.<br>
+<p class=sp></p>
+Kanvas dan mesin penamaannya sudah jalan: etanol dan isoamil asetat (aroma pisang) terbaca benar. Sekarang aku rapikan detail tampilannya dan cek versi HP.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 08:15 WIB</time></div><div class="isi">📷 (mengirim screenshot)<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 08:15 WIB</time></div><div class="isi">Now an interaction test: build molecules by clicking, the way a user would.<br>
+<p class=sp></p>
+Semua interaksinya berjalan: rantai, rangkap dua dan tiga, O, urungkan, hapus, seret-sambung, catat, dan state tersimpan. Aku cek lagi gambarnya.<br>
+<p class=sp></p>
+Ruang 2: Lab Organik sudah bisa dicoba. Preview-nya sudah kuperbarui di link yang sama: <b><a href="https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW">https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW</a></b> (kartu &quot;02 · Lab Organik&quot; di beranda sekarang bisa diklik).<br>
+<p class=sp></p>
+<b>Rakit Molekul</b><br>
+<ul>
+<li><b>Papan rakit</b> bergaya model molekul: C hitam, O merah, H putih, di atas kertas berpetak.</li>
+<li>Klik tempat kosong untuk menaruh atom, klik atom untuk menyambung atom baru, dan seret dari atom ke atom untuk membuat ikatan.</li>
+<li>Klik sebuah ikatan untuk mengubahnya: tunggal → rangkap dua → rangkap tiga.</li>
+<li>Ada alat Geser, Hapus, dan Urungkan (juga bisa Ctrl+Z).</li>
+<li><b>H otomatis</b> (bisa dimatikan): atom H ditambahkan dan dilepas sendiri supaya C selalu punya 4 ikatan dan O punya 2. Kalau dimatikan, siswa bisa latihan menghitung valensi sendiri. Atom yang kelebihan ikatan berkedip merah, dan yang masih kurang diberi titik kuning.</li>
+<li><b>Nama IUPAC langsung muncul</b>. Penulisannya mengikuti gaya buku SMA, misalnya <i>3-metil-2-butanol</i>, <i>1,3-butadiena</i>, <i>asam 2-metilpropanoat</i>. Ada juga:</li>
+<li>penulisan IUPAC terbaru, misalnya <i>3-metilbutan-2-ol</i>;</li>
+<li>nama umum, misalnya <i>etil alkohol</i>, <i>dietil eter</i>, <i>aseton</i>, <i>isoamil asetat</i>.</li>
+<li><b>Info senyawa</b>: golongan, gugus fungsi, rumus molekul, Mr beserta cara menghitungnya, rumus umum, isomer fungsi, dan kegunaannya di kehidupan sehari-hari untuk senyawa yang umum.</li>
+<li><b>Di kanvas</b>, gugus fungsi disorot kuning dan karbon rantai utama diberi nomor. Ada juga <b>langkah-langkah cara memberi nama</b> untuk tiap molekul.</li>
+<li><b>Tampilan</b> bisa diganti antara struktur lengkap dan ringkas (CH₃, CH₂, OH).</li>
+<li><b>Pelengkap</b>: 23 contoh siap pakai (LPG, isooktana, gliserol, MTBE, aseton, cuka, ester aroma pisang dan nanas), tabel ringkasan 9 golongan, tutorial, tombol catat ke Buku Catatan, dan 4 fakta baru tentang senyawa karbon.</li>
+<li><b>Cakupan</b>: rantai terbuka, maksimal 10 atom C, dan satu jenis gugus fungsi. Di luar itu, misalnya cincin, enol, atau campuran alkohol + aldehid, lab akan bilang &quot;di luar cakupan&quot; beserta alasannya, bukan menebak nama.</li>
+</ul>
+<b>Pengecekan:</b> mesin penamaannya kuuji dengan 77 senyawa dan semuanya keluar dengan nama yang benar. Total 112 tes otomatis lulus. Aku juga mensimulasikan perakitan lewat klik sungguhan (rantai, rangkap, O, hapus, urungkan, seret-sambung) dan hasilnya benar. Di tampilan terang, gelap, dan HP tidak ada error. Di HP, nama senyawa juga muncul langsung di bawah papan supaya tidak perlu menggulir.<br>
+<p class=sp></p>
+Yang belum dibuat adalah tahap 2 Lab Organik: pencari isomer, meja reaksi (oksidasi dan esterifikasi), uji Tollens/Fehling/iodoform dengan gambar tabung reaksi, dan misi isomer.<br>
+<p class=sp></p>
+Mau lanjut ke tahap 2, atau upload ke GitHub Pages dulu? Kalau mau upload, kabari username GitHub kamu dan nama repo yang kamu mau.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 08:44 WIB</time></div><div class="isi">buat lebih seamless lagi, kemudian tambahkan mode 3d<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 08:48 WIB</time></div><div class="isi">Isooktana punya dua atom H yang bertabrakan, jadi aku tambahkan optimasi rotasi ikatan supaya bentuknya realistis.<br>
+<p class=sp></p>
+Sekarang tampilan 3D-nya: bola-pasak yang bisa diputar, dengan transisi berubah dari gambar 2D datar menjadi bentuk 3D.<br>
+<p class=sp></p>
+Ada dua hal yang perlu kuperbaiki: klik ikatan gagal di tes otomatis (mungkin karena animasi masih berjalan saat diklik), dan ada error viewBox di HP. Aku cek dulu.<br>
+<p class=sp></p>
+Update: kanvas 2D sudah mulus (pratinjau &quot;hantu&quot; atom C terlihat di gambar). Tapi saat pindah ke 3D, papannya masih menampilkan gambar 2D, jadi aku cari penyebabnya.<br>
+<p class=sp></p>
+Ketemu penyebabnya: elemen SVG tidak punya properti <code>.hidden</code> seperti elemen HTML biasa, jadi atributnya harus diatur langsung.<br>
+<p class=sp></p>
+3D-nya sudah jalan, termasuk morf dari 2D ke 3D di tengah animasi. Sisanya beberapa sentuhan: model diperbesar dan warna mode gelap dibuat lebih kontras.<br>
+<p class=sp></p>
+Lab Organik sekarang lebih mulus dan punya <b>Model 3D</b>. Preview-nya sudah kuperbarui di link yang sama: <b><a href="https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW">https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW</a></b><br>
+<p class=sp></p>
+<b>Lebih mulus</b><br>
+<ul>
+<li><b>Atom bergerak halus, tidak lagi muncul atau hilang tiba-tiba.</b> Atom baru &quot;tumbuh&quot; keluar dari atom yang diklik, atom H meluncur ke tempatnya, dan atom yang dihapus mengecil lalu hilang. Urungkan juga beranimasi, dan contoh siap pakai muncul atom demi atom.</li>
+<li><b>Pratinjau sebelum klik.</b> Kalau kursor diarahkan ke sebuah atom, akan muncul atom bayangan di tempat atom baru nanti dipasang. Kalau diarahkan ke ikatan, muncul label kecil &quot;→ rangkap 2&quot; atau &quot;→ rangkap 3&quot;.</li>
+<li><b>✨ Rapikan</b> menyusun ulang molekul yang berantakan jadi seperti gambar di buku, dengan animasi.</li>
+<li><b>Nama senyawa selalu terlihat</b> di atas papan, jadi tidak perlu menggulir lagi. Panel hasil hanya berganti saat namanya memang berubah, dengan efek muncul pelan.</li>
+</ul>
+<b>🧊 Mode Model 3D</b><br>
+<ul>
+<li><b>Tekan &quot;Model 3D&quot;, gambar 2D di layar langsung mengembang jadi model bola-pasak 3D.</b> Ukuran dan posisinya sama persis dengan gambar 2D, jadi perpindahannya tidak melompat. Kembali ke 2D juga beranimasi, dari 3D menjadi datar lagi.</li>
+<li><b>Bentuknya mengikuti aturan VSEPR:</b></li>
+<li>C sp³ tetrahedral 109,5°</li>
+<li>C=C dan C=O segitiga datar 120°</li>
+<li>C≡C linear 180°</li>
+<li>O pada alkohol/eter bengkok 104,5°</li>
+<li><b>Panjang ikatan memakai nilai asli,</b> misalnya C–C 1,54 Å, C=C 1,34 Å, dan C–H 1,09 Å.</li>
+<li><b>Molekul bercabang tidak saling bertabrakan.</b> Ikatannya diputar sampai atom-atomnya tidak berdesakan, misalnya pada isooktana.</li>
+<li><b>Cara memakai:</b> seret untuk memutar (molekul tetap berputar sebentar setelah dilepas), scroll atau cubit untuk zoom, dan model berputar sendiri saat didiamkan. Tombol <b>Sudut awal</b> mengembalikan posisi semula, dan label atom bisa dinyalakan atau dimatikan.</li>
+<li><b>Informasi di bawah model:</b> keterangan seperti &quot;C sp³ × 6 · tetrahedral 109,5°&quot;. Kalau kursor diarahkan ke atom, muncul hibridisasi dan bentuknya, misalnya &quot;Atom C nomor 2 · sp² · segitiga datar (120°)&quot;.</li>
+<li>Gugus fungsinya tetap disorot kuning di 3D, dan mode gelap juga sudah didukung.</li>
+</ul>
+<b>Pengecekan:</b> 119 tes otomatis lulus, termasuk 7 tes baru untuk sudut 109,5°/120°/180°, zig-zag anti pada butana, dan memastikan tidak ada atom bertumpuk. Uji klik sungguhan dan perpindahan 2D ↔ 3D di laptop dan HP (terang dan gelap) berjalan tanpa error.<br>
+<p class=sp></p>
+Satu catatan: kalau kamu mengklik sangat cepat saat animasi masih berjalan (sekitar ¼ detik), klik mengenai posisi atom yang sedang bergerak. Ini wajar dan sesuai dengan yang terlihat di layar.<br>
+<p class=sp></p>
+Mau lanjut ke tahap 2 Lab Organik (pencari isomer, meja reaksi, uji Tollens/Fehling), atau upload ke GitHub Pages dulu?<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 09:07 WIB</time></div><div class="isi">kasih keterangan sudutnya<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 09:08 WIB</time></div><div class="isi">Busur sudutnya sering tertutup bola atom, jadi aku perbesar jarinya dan menggambarnya di lapisan paling atas.<br>
+<p class=sp></p>
+Busurnya sekarang jelas terlihat. Tinggal cek efek hover (semua sudut di satu atom), karena di tes otomatis belum terpicu.<br>
+<p class=sp></p>
+Saat kursor diarahkan ke atom C sp², ketiga sudut 120°-nya muncul dan membentuk satu lingkaran penuh (3 × 120° = 360°). Aku commit dan publish sekarang.<br>
+<p class=sp></p>
+Model 3D sekarang menampilkan keterangan sudut ikatan. Preview-nya sudah kuperbarui di link yang sama: <b><a href="https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW">https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW</a></b><br>
+<p class=sp></p>
+<b>Cara kerjanya</b><br>
+<ul>
+<li><b>Busur dan label sudut.</b> Setiap atom C dan O punya busur di antara dua ikatannya, dengan label angka seperti <b>109,5°</b>, <b>120°</b>, <b>180°</b>, atau <b>104,5°</b>. Busur dan label ikut berputar bersama modelnya.</li>
+<li><b>Warna sesuai jenis atom C:</b></li>
+</ul>
+<table>
+<tr><th>Warna</th><th>Jenis C</th><th>Sudut</th></tr>
+<tr><td>🟡 Kuning</td><td>sp³</td><td>109,5°</td></tr>
+<tr><td>🔵 Biru</td><td>sp²</td><td>120°</td></tr>
+<tr><td>🔴 Merah</td><td>sp</td><td>180°</td></tr>
+</table>
+<p class=sp></p>
+  Keterangan warna di bawah model juga memakai warna yang sama.<br>
+<ul>
+<li><b>Supaya tidak penuh</b>, awalnya cuma satu sudut per atom yang ditampilkan.</li>
+<li><b>Semua sudut di satu atom.</b> Arahkan kursor ke atom untuk melihat semua sudutnya sekaligus. Contohnya, di atom C=C pada 2-butena muncul tiga busur 120° yang membentuk satu lingkaran penuh. Teks di bawah model juga berubah, misalnya &quot;Atom C nomor 2 · sp² · segitiga datar · sudut ikatan 120°&quot;.</li>
+<li><b>Pada atom O</b> (alkohol/eter), sudutnya 104,5° dan bentuknya disebut &quot;bengkok&quot;.</li>
+<li><b>Bisa dimatikan</b> lewat sakelar <b>Sudut ikatan</b> kalau mau tampilan bersih.</li>
+<li><b>Panel &quot;Kenapa sudutnya segitu?&quot;</b> menjelaskan teori VSEPR dengan singkat: 4 arah ikatan → tetrahedral 109,5°, 3 arah → segitiga datar 120°, 2 arah → linear 180°. Kalau molekulnya punya O, ada tambahan penjelasan kenapa sudutnya jadi 104,5° (karena 2 pasangan elektron bebas, seperti pada air).</li>
+</ul>
+<b>Pengecekan:</b> angka sudutnya dihitung dari bentuk 3D yang sebenarnya, bukan cuma ditulis. Tes otomatis memastikan metana 109,5°, etena 120°, etuna 180°, dan O pada eter 104,5°. Total 120 tes lulus, dan di laptop maupun HP (terang dan gelap) tidak ada error.<br>
+<p class=sp></p>
+Mau lanjut ke tahap 2 Lab Organik (pencari isomer, meja reaksi, uji Tollens/Fehling), atau upload ke GitHub Pages dulu?<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 10:30 WIB</time></div><div class="isi">Perbagus uinya<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 10:32 WIB</time></div><div class="isi">Sekarang lapisan tema barunya, ditulis sebagai file CSS terpisah yang menimpa gaya lama:<br>
+<p class=sp></p>
+Lagi merapikan sisa font monospace di tabel/hasil Lab Organik.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 10:35 WIB</time></div><div class="isi">📷 (mengirim screenshot)<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 10:35 WIB</time></div><div class="isi">Sekarang memotret ulang semua halaman dengan tema baru untuk dicek.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 10:36 WIB</time></div><div class="isi">📷 (mengirim screenshot)<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 10:36 WIB</time></div><div class="isi">Halaman sudah rapi semua, tes juga lolos. Lanjut commit dan publikasi.<br>
+<p class=sp></p>
+You&#x27;ve hit your 5-hour limit · resets 3:50am (UTC)<br>
+<p class=sp></p>
+Tampilan baru sudah jadi dan sudah online: <a href="https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW.">https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW.</a> Semua 120 tes lolos, dan di semua halaman, baik mode terang, gelap, maupun HP, tidak ada error atau tampilan yang meluber ke samping.<br>
+<p class=sp></p>
+<b>Yang berubah:</b><br>
+<p class=sp></p>
+<ul>
+<li><b>Gaya keseluruhan:</b> sekarang mirip buku catatan lab, dengan latar kertas berpetak hijau muda dan tulisan hijau tua. Warna utamanya hijau SMAN 5.</li>
+<li><b>Warna per ruang:</b> Ruang Elektrokimia pakai aksen biru (seperti larutan CuSO₄), Lab Organik pakai hijau. Tab aktif, titik penanda, dan tautan ikut warna ruangnya.</li>
+<li><b>Huruf:</b></li>
+<li>Judul pakai huruf Bricolage Grotesque, gratis dan sudah dimasukkan langsung ke dalam situs, jadi tetap tampil walau tanpa internet.</li>
+<li>Label yang dulu huruf kapital semua sekarang ditulis biasa, jadi lebih enak dibaca.</li>
+<li>Huruf mesin ketik (monospace) sekarang cuma dipakai untuk rumus dan angka.</li>
+<li><b>Beranda baru:</b></li>
+<li>Bagian atas: judul besar &quot;Lab Kimia Virtual&quot;, logo sekolah, dua tombol masuk ruang, dan molekul 3D yang berputar sendiri. Molekulnya bisa diseret, dan tombol &quot;Ganti molekul&quot; mengganti molekulnya bergiliran (etanol, aseton, asam asetat, etena, aroma pisang, etuna, gliserol, metana).</li>
+<li>Kartu ruang sekarang berbentuk kotak tabel periodik: <b>1 Ek</b> untuk Elektrokimia dan <b>2 Or</b> untuk Organik, lengkap dengan daftar mode di tiap ruang.</li>
+<li><b>Lab Organik:</b> tabel golongan dan hasil identifikasi sekarang pakai huruf biasa. Nama senyawa ditulis dengan huruf judul supaya lebih menonjol.</li>
+</ul>
+Tombol unduh file di halaman artifact Claude masih belum berfungsi, jadi pakai &quot;Salin tabel&quot; dulu. Nanti di GitHub Pages tombol itu akan berfungsi normal.<br>
+<p class=sp></p>
+Perubahan sudah disimpan sebagai commit di git, tapi baru di sini, belum dikirim ke GitHub. Langkah berikutnya bisa Lab Organik Tahap 2 (pencari isomer, tabel reaksi, uji Tollens/Fehling/iodoform, misi isomer), atau upload ke GitHub Pages. Kalau mau upload, kirimkan username GitHub dan nama repo yang diinginkan.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 11:02 WIB</time></div><div class="isi">tambahkan audionya biar ada efek suara gitu<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 11:02 WIB</time></div><div class="isi">Saya buat efek suaranya langsung dari kode (Web Audio), tanpa file audio, jadi situs tetap ringan dan bisa dipakai offline. Saya cek dulu struktur kodenya.<br>
+<p class=sp></p>
+Saya sedang menulis mesin suaranya (<code>js/suara.js</code>). Setelah itu suaranya saya pasang ke tiap ruang.<br>
+<p class=sp></p>
+Sedang memasang suara khusus di Ruang Volta (denting logam, LED menyala, kipas berputar).<br>
+<p class=sp></p>
+Sekarang Baterai Buah.<br>
+<p class=sp></p>
+Lagi memperbaiki baris import suara yang tadi salah tempat, lalu lanjut ke Elektrolisis.<br>
+<p class=sp></p>
+Sekarang jalankan ulang perubahan Elektrolisis:<br>
+<p class=sp></p>
+Sekarang Lab Organik: atom yang menempel, ikatan, dan hapus.<br>
+<p class=sp></p>
+Semua suara sudah terpasang. Sekarang build, tes, dan cek di browser.<br>
+<p class=sp></p>
+Sekarang saya cek di browser sungguhan: tiap aksi harus benar-benar memicu suara, dan tidak boleh ada error.<br>
+<p class=sp></p>
+Semua aksi memicu suara yang tepat. Waktu suara dimatikan tidak ada bunyi sama sekali, gelembung berhenti saat pindah halaman, dan tidak ada error. Lanjut commit dan publikasi.<br>
+<p class=sp></p>
+Efek suara sudah ditambahkan dan sudah online: <a href="https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW">https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW</a><br>
+<p class=sp></p>
+Suaranya dibuat langsung oleh kode, tanpa file audio. Jadi ukuran situs hampir tidak bertambah dan tetap jalan offline. Saya sudah cek di browser bahwa tiap aksi memicu suara dan tidak ada error. Tapi saya tidak bisa mendengarnya sendiri, jadi keras-pelan dan enak-tidaknya belum dicek dengan telinga.<br>
+<p class=sp></p>
+<b>Tombol 🔊 di kepala halaman</b> (di sebelah tombol mode gelap) untuk mematikan atau menyalakan suara. Pilihannya diingat browser. Ada satu langkah baru di tur beranda yang menjelaskan tombol ini.<br>
+<p class=sp></p>
+<b>Suara di tiap ruang:</b><br>
+<p class=sp></p>
+<table>
+<tr><th>Ruang</th><th>Suara</th></tr>
+<tr><td>Umum</td><td>Klik halus di semua tombol. Desir saat Buku Catatan dibuka atau ditutup. Goresan pensil plus &quot;ting&quot; saat mencatat. Dengung rendah kalau ada yang salah.</td></tr>
+<tr><td>Sel Volta</td><td>Denting logam saat memilih elektroda, nadanya beda tiap logam. &quot;Ding&quot; saat LED atau jam menyala, dengung saat kipas berputar. Suara turun saat reaksi berhenti.</td></tr>
+<tr><td>Baterai Buah</td><td>Bunyi tetes saat ganti buah, denting saat ganti logam, &quot;ding&quot; saat beban menyala.</td></tr>
+<tr><td>Elektrolisis</td><td>Bunyi tuang larutan saat ganti larutan. Gelembung gas terus terdengar selama arus mengalir: makin besar arusnya, makin rapat gelembungnya. Larutan yang tidak menghasilkan gas tidak bergelembung.</td></tr>
+<tr><td>Korosi</td><td>Denting kaca saat memilih tabung, dan detak tiap pergantian hari.</td></tr>
+<tr><td>Lab Organik</td><td>Bunyi &quot;pop&quot; saat atom menempel, nadanya beda untuk C, O, dan H. Klik bertingkat untuk ikatan tunggal, rangkap 2, dan rangkap 3. Bunyi turun saat menghapus. Denting kecil tiap kali molekul mendapat nama baru. Desir saat pindah ke 3D.</td></tr>
+<tr><td>Tantangan</td><td>Fanfare saat misi selesai dan saat sertifikat dibuat.</td></tr>
+</table>
+<p class=sp></p>
+Browser baru mengizinkan suara setelah ada klik pertama di halaman, jadi suara pertama muncul setelah kamu mengklik sesuatu. Gelembung juga otomatis berhenti saat pindah halaman atau saat tab disembunyikan.<br>
+<p class=sp></p>
+Coba dengarkan dulu ya. Kalau ada suara yang terlalu keras, mengganggu (misalnya klik di semua tombol), atau kurang cocok, bilang saja, nanti saya sesuaikan.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 11:35 WIB</time></div><div class="isi">bikin visualnya juga interaktif untuk yang elektrokimia, bisa dipijit pijit sesuai fungsi, tambahkan juga visual gelembung dan juga pokonya bagusin lagi, sama bikin jadi bisa diputar 3d<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 11:35 WIB</time></div><div class="isi">Ini perubahan besar, jadi saya cek dulu kondisi visual Elektrokimia sekarang. Proyek ini memakai skill anatomy untuk gambarnya, jadi saya muat juga panduannya.<br>
+<p class=sp></p>
+Sebelum memutuskan cara membuatnya, saya cek dulu figur Elektrokimia yang sekarang: apa saja yang sudah bisa diklik dan apakah gelembungnya sudah ada.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 11:36 WIB</time></div><div class="isi">(Menjawab pertanyaan: <i>Bikin 4 gambar Elektrokimia (Volta, Baterai Buah, Elektrolisis, Korosi) bisa diputar 3D itu proyek besar. Mode 3D di skill anatomy masih beta dan memutar satu benda per gambar; kalau keempatnya, perkiraannya 6 jam lebih. Mau mulai dari mana?</i>)<br>
+<p class=sp></p>
+<b>3D bebas gaya baru</b><br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 11:37 WIB</time></div><div class="isi">Pilihan diterima: adegan 3D gaya baru dengan three.js untuk keempat ruang. Saya pasang three.js dulu, lalu pelajari model data tiap ruang.<br>
+<p class=sp></p>
+three.js 0.187 sudah terpasang. Sekarang saya pelajari model data tiap ruang supaya adegan 3D-nya digerakkan oleh angka yang sama.<br>
+<p class=sp></p>
+Mesin jadi. Sekarang pustaka alat lab-nya: gelas kimia, elektroda, kabel, multimeter, saklar, LED, jam, kipas, dan meja.<br>
+<p class=sp></p>
+Sekarang sistem partikelnya: gelembung gas yang naik dan pecah di permukaan, juga elektron dan ion yang mengalir.<br>
+<p class=sp></p>
+Sekarang adegan Sel Volta. Saya cek dulu bagian panel hasilnya, karena saya mau menambahkan status jembatan garam dan saklar.<br>
+<p class=sp></p>
+Saya tulis adegan 3D Sel Volta.<br>
+<p class=sp></p>
+Sekarang hubungkan ke <code>volta/ui.js</code>: status sirkuit, aksi pijit, dan sakelar 2D/3D.<br>
+<p class=sp></p>
+Sudah jauh lebih baik. Sekarang saya rapikan komposisinya (adegan agak terlalu tinggi), pertegas kaca dan larutannya, lalu uji klik pada jembatan garam, saklar, dan elektroda.<br>
+<p class=sp></p>
+Klik pertama meleset karena koordinat tebakan saya salah. Saya tambahkan kait debug kecil supaya tes bisa menghitung posisi layar tiap alat, sekaligus perbesar adegannya sedikit.<br>
+<p class=sp></p>
+Baterai Buah 3D jalan. Keranjang berhasil menambah buah sampai 3, dan menu ganti buah memunculkan apel. Kabel probe yang menyilang dan keranjang yang terpotong di kiri saya rapikan dulu.<br>
+<p class=sp></p>
+Sekarang Elektrolisis, ruang yang paling banyak gelembungnya. Saya cek dulu output modelnya.<br>
+<p class=sp></p>
+Klik tabung sudah berfungsi: tabung 3 terangkat dan nomornya tersorot. Kalendernya ternyata di luar bingkai kamera, jadi saya pindahkan ke depan rak, lalu uji lagi dengan waktu yang berjalan.<br>
+<p class=sp></p>
+Kalender berfungsi: diklik, lalu waktu maju ke hari ke-3/4. Karatnya masih kurang kelihatan karena tertutup kaca tabung. Kaca tabung reaksi saya buat lebih bening dan warna karatnya saya pertegas.<br>
+<p class=sp></p>
+I&#x27;ll add a 3D tour step to each room, right after the 2D figure step. It gets skipped automatically when 2D is shown.<br>
+<p class=sp></p>
+Mobile, dark mode and the 2D/3D switch all work. Two things to fix: the top labels overlap on the phone view, and the legend dots look out of place. Checking the legend markup now.<br>
+<p class=sp></p>
+The legend puts each dot after its word, and the redesign adds an extra decorative dot in front. I&#x27;ll make the dots come before their words and drop the extra one in the figure legends.<br>
+<p class=sp></p>
+The screenshots look unchanged, so I&#x27;m checking that the build actually picked up the edits.<br>
+<p class=sp></p>
+The new screenshots were saved into the project folder rather than the scratchpad. Moving them over:<br>
+<p class=sp></p>
+Labels and legends now fit at phone width. Running the tests, then committing:<br>
+<p class=sp></p>
+Ruang Elektrokimia sekarang punya model 3D interaktif di keempat mode: Sel Volta, Baterai Buah, Elektrolisis, dan Korosi. Semuanya sudah dipublikasikan ke artifact: <a href="https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW">https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW</a><br>
+<p class=sp></p>
+<b>Cara pakai:</b> seret untuk memutar, scroll atau cubit untuk zoom. Kalau kursor diarahkan ke suatu bagian, muncul keterangan alatnya. Tombol <b>⟲ Sudut awal</b> mengembalikan kamera ke posisi awal.<br>
+<p class=sp></p>
+<b>Yang bisa dipijit:</b><br>
+<ul>
+<li><b>Sel Volta:</b></li>
+<li>Klik elektroda untuk mengganti logam.</li>
+<li>Klik jembatan garam untuk mengangkatnya; voltmeter langsung turun ke 0 V.</li>
+<li>Klik saklar pisau untuk memutus arus, dan papan beban untuk berganti antara LED, jam, dan kipas.</li>
+<li>Elektron, kation, dan anion terlihat mengalir di kabel dan jembatan garam.</li>
+<li><b>Baterai Buah:</b></li>
+<li>Klik buah untuk memerasnya (keluar cipratan sari) lalu menggantinya dengan lemon, apel, atau kentang.</li>
+<li>Klik logam anoda untuk memilih Zn, Mg, atau Fe.</li>
+<li>Klik keranjang untuk menambah buah yang dirangkai seri.</li>
+<li><b>Elektrolisis:</b></li>
+<li>Tombol power di catu daya menyalakan arus, dan kenop mengatur besar arusnya.</li>
+<li>Klik pipa U untuk mengganti larutan, dan botol PP untuk meneteskan indikator.</li>
+<li>Ada gelembung gas yang naik lalu pecah di permukaan, dengan perbandingan H₂ : O₂ = 2 : 1 sesuai Hukum Faraday.</li>
+<li>Gas Cl₂ terlihat kekuningan, katoda berubah merah muda karena fenolftalein, dan tembaga mengendap di katoda.</li>
+<li><b>Korosi:</b></li>
+<li>Klik tabung untuk mengangkat dan memilihnya, dan klik kalender untuk memajukan hari.</li>
+<li>Karat muncul bertahap. Kawat Mg ikut menipis dan mengeluarkan gelembung.</li>
+</ul>
+<b>Tambahan:</b><br>
+<ul>
+<li>Di bawah tiap gambar ada sakelar <b>Gambar 2D / 3D</b>. Pilihannya diingat; kalau perangkat tidak mendukung 3D, otomatis tampil 2D.</li>
+<li>Tutorial tiap mode punya langkah baru yang menjelaskan model 3D.</li>
+<li>Legenda warna di bawah gambar sekarang lebih rapi, dengan titik warna di depan namanya.</li>
+</ul>
+Semua sudah saya cek di tampilan HP (lebar 390 px) dan laptop, mode terang dan gelap, plus perpindahan 2D/3D: tidak ada error dan tidak ada yang meluber. Tes otomatis lulus semua (123), dan perubahannya sudah di-commit.<br>
+<p class=sp></p>
+<b>Perlu diketahui:</b><br>
+<ul>
+<li>Ukuran situs naik dari sekitar 600 KB menjadi sekitar 1,2 MB karena library 3D-nya (three.js).</li>
+<li>Di dalam artifact Claude, tombol unduh (tabel Buku Catatan dan sertifikat) memang tidak berfungsi karena viewer artifact tidak mengizinkan unduhan. Di GitHub Pages nanti tombolnya akan berfungsi normal.</li>
+</ul>
+Yang masih menunggu kamu: Lab Organik Fase 2, dan upload ke GitHub Pages (saya perlu username dan nama repo-nya).<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 12:15 WIB</time></div><div class="isi">tugas lu mulusin aja sama optimize biar gk lag<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 12:19 WIB</time></div><div class="isi">Now hiding the electron/ion particles when they&#x27;re inactive, and fixing the ion jitter:<br>
+<p class=sp></p>
+Triangles dropped by 70% in Elektrolisis, but fps barely moved, so the cost is per pixel. Testing the material shaders (clearcoat, iridescence):<br>
+<p class=sp></p>
+While the reaction runs, the UI loop updates the hidden 2D figure and the text every frame as well. Measuring total main-thread time (script, layout, style) per second:<br>
+<p class=sp></p>
+The main thread costs about 3 ms per frame, so the real bottleneck is the GPU. Implementing the engine changes now:<br>
+<p class=sp></p>
+Next: keeping the fan&#x27;s shadow live while it spins, and only touching label HTML when the text actually changes:<br>
+<p class=sp></p>
+Now skipping updates to the 2D figure while it&#x27;s hidden, and refreshing it when the user switches back:<br>
+<p class=sp></p>
+fps roughly doubled in all four rooms. The adaptive resolution kicks in and per-frame main-thread time went down. Now re-running the earlier click tests to make sure every interaction still works:<br>
+<p class=sp></p>
+All interactions still work. The ReadPixels warnings come from the test&#x27;s own screenshot capture, not from the site. Checking how the scene looks at the lowest adaptive resolution:<br>
+<p class=sp></p>
+The recurring 50–120 ms tasks are the software GPU emulator, not the site. The real problem is the one-off stalls of about 1.2 s and 0.8 s when a room opens. Finding out which step causes them:<br>
+<p class=sp></p>
+A 1.3 s main-thread block happens right after the scene is built and before the first render. Profiling to find out what it is:<br>
+<p class=sp></p>
+The warning is gone. Last visual check: the loading state, and the bubbles after the compaction change.<br>
+<p class=sp></p>
+Bubbles, the copper deposit and electron flow all still render. One thing I spotted: at 900 px width, the &quot;Katoda/Anoda&quot; labels in Elektrolisis fall outside the top of the frame.<br>
+<p class=sp></p>
+The labels fit now. Cleaning up the stray screenshots, then running the tests, committing and publishing:<br>
+<p class=sp></p>
+Udah, versi 3D yang lebih ringan dan mulus udah dipublikasikan: <a href="https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW">https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW</a><br>
+<p class=sp></p>
+Di emulator GPU lambat yang gue pakai buat tes, fps di keempat ruang naik sekitar 1,5 sampai 2 kali lipat. Angka persisnya di HP lu bakal beda, tapi arahnya sama.<br>
+<p class=sp></p>
+<b>Penyebab lag terbesar ternyata jumlah piksel yang digambar, bukan kodenya.</b> Jadi yang gue ubah:<br>
+<ul>
+<li><b>Resolusi menyesuaikan sendiri:</b> kalau gambar mulai patah-patah, resolusi turun sedikit, lalu naik lagi kalau HP-nya sanggup. HP dan laptop spek rendah langsung mulai dari setelan lebih ringan.</li>
+<li><b>Maksimal sekitar 60 fps</b> di layar 120 Hz, biar HP nggak cepat panas (HP panas bikin makin lag).</li>
+<li><b>Bayangan dihitung ulang cuma kalau ada yang bergerak,</b> misalnya jembatan garam diangkat atau baling-baling kipas muter. Sebelumnya dihitung ulang terus tiap frame.</li>
+<li><b>Partikel yang nggak kelihatan nggak digambar lagi.</b> Di Elektrolisis, 500 slot gelembung kosong tadinya tetap digambar. Jumlah segitiga turun dari 205 ribu jadi 58 ribu.</li>
+</ul>
+<b>Biar lebih mulus:</b><br>
+<ul>
+<li><b>Ion di Sel Volta nggak gemetar lagi.</b> Tadinya posisinya diacak ulang tiap kali datanya update.</li>
+<li><b>Pas buka ruang:</b> halaman muncul duluan dengan tulisan &quot;Menyiapkan alat 3D…&quot;, baru model 3D-nya muncul pelan-pelan. Shader juga disiapkan di awal, jadi klik pertama (misalnya ganti beban ke kipas) nggak tersendat. Di Chrome dan Android, penyiapan ini jalan di latar tanpa bikin halaman macet.</li>
+<li><b>Kerja per frame dikurangi:</b> hover cuma dicek sekali per frame, label cuma ditulis ulang kalau isinya berubah, dan gambar 2D yang lagi disembunyiin nggak ikut di-update terus.</li>
+<li><b>Label Katoda/Anoda di Elektrolisis</b> nggak kepotong lagi di layar lebar sedang.</li>
+</ul>
+Semua klik di keempat ruang udah gue tes ulang dan masih jalan, tampilan HP dan mode gelap aman, dan 123 tes otomatis lulus. Perubahannya juga udah di-commit.<br>
+<p class=sp></p>
+Satu catatan: di perangkat yang lemah banget, gambarnya bakal sedikit lebih buram, karena resolusinya diturunin biar tetap lancar.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 14:47 WIB</time></div><div class="isi">oke lanjut sekarang finalnya biar bisa dipake<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 14:48 WIB</time></div><div class="isi">Gue cek dulu semua halaman buat error dan request keluar, biar file final-nya bisa jalan di mana aja (offline juga).<br>
+<p class=sp></p>
+Semua halaman bersih, nggak ada error dan nggak ada request ke internet (bisa jalan offline). Sekarang gue siapin paket rilisnya.<br>
+<p class=sp></p>
+Sekarang panduan pasangnya, ditulis buat orang yang belum pernah pakai GitHub:<br>
+<p class=sp></p>
+Isi panduannya cocok dengan tombol yang ada di situs. Sekarang README buat repo, file zip, lalu commit:<br>
+<p class=sp></p>
+Sekarang publish versi final ke artifact juga:<br>
+<p class=sp></p>
+Versi final udah jadi dan siap dipakai. Gue kirim <b>lab-kimia-virtual.zip</b> (380 KB) dan <b>CARA-PASANG.md</b>.<br>
+<p class=sp></p>
+<b>Isi zip-nya:</b><br>
+<ul>
+<li><b><code>index.html</code></b>: seluruh situs dalam satu file (sekitar 1,2 MB), termasuk 3D, suara, Buku Catatan, dan sertifikat. Jalan tanpa internet, jadi tinggal dobel-klik, atau kirim lewat WhatsApp atau flashdisk.</li>
+<li><b><code>CARA-PASANG.md</code></b>: panduan langkah demi langkah.</li>
+</ul>
+<b>Supaya dapat link online yang tetap (GitHub Pages, gratis):</b><br>
+<ol>
+<li>Bikin repo baru di github.com, misalnya <code>lab-kimia</code>, dan pilih <b>Public</b>.</li>
+<li>Klik <b>uploading an existing file</b>, seret <code>index.html</code>, lalu <b>Commit changes</b>.</li>
+<li>Buka <b>Settings → Pages</b>, pilih <b>Branch: main</b> dan folder <b>/ (root)</b>, lalu <b>Save</b>.</li>
+<li>Tunggu 1–2 menit. Link-nya jadi <code><a href="https://NAMA-AKUN.github.io/lab-kimia/">https://NAMA-AKUN.github.io/lab-kimia/</a></code>.</li>
+</ol>
+QR code di tombol <b>📱 Buka di HP</b> otomatis ngarah ke link itu, jadi nggak perlu diubah apa-apa.<br>
+<p class=sp></p>
+<b>Yang udah gue cek sebelum rilis:</b><br>
+<ul>
+<li>Semua halaman dibuka di laptop (terang) dan HP (gelap): nggak ada error, nggak ada tampilan yang meluber, dan nggak ada request ke internet.</li>
+<li>123 tes otomatis lulus.</li>
+<li>Deskripsi situs udah gue perbarui, plus judul dan deskripsi pratinjau biar rapi pas link-nya dibagikan di WhatsApp.</li>
+<li>Versi yang sama udah dipublikasikan ke artifact: <a href="https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW.">https://claude.ai/artifact/VL6xD3TRBCBcVeYkLkDbNW.</a> Di artifact, tombol unduh (tabel Buku Catatan dan sertifikat) memang nggak jalan, tapi di GitHub Pages atau pas dibuka offline jalan normal.</li>
+</ul>
+Gue nggak bisa upload ke GitHub langsung, karena di sesi ini belum ada akun GitHub yang terhubung. Jadi langkah upload di atas perlu lu lakuin sendiri. Kalau mau gue yang push, sambungin GitHub di pengaturan claude.ai, terus kasih tahu nama akun dan repo-nya.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 15:01 WIB</time></div><div class="isi">mana gk muncul caranya<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 15:01 WIB</time></div><div class="isi">Maaf, file panduannya nggak kebuka di aplikasi. Ini isinya langsung di sini:<br>
+<p class=sp></p>
+<h4>Cara memasang Lab Kimia Virtual</h4>
+<p class=sp></p>
+Seluruh situs ada di <b>satu file, <code>index.html</code></b>, yang ada di dalam <b>lab-kimia-virtual.zip</b> yang gue kirim tadi. Ekstrak dulu zip-nya. Kalau zip-nya juga nggak muncul, bilang aja, nanti gue kirim ulang.<br>
+<p class=sp></p>
+<h4>Cara 1: online pakai GitHub Pages (gratis, link-nya tetap)</h4>
+<ol>
+<li>Buka <b>github.com</b>, lalu login atau daftar akun.</li>
+<li>Klik tombol <b>+</b> di kanan atas, lalu <b>New repository</b>.</li>
+</ol>
+<ul>
+<li>Repository name: <code>lab-kimia</code></li>
+<li>Pilih <b>Public</b></li>
+<li>Klik <b>Create repository</b></li>
+</ul>
+<ol>
+<li>Di halaman repo, klik tulisan biru <b>&quot;uploading an existing file&quot;</b>.</li>
+<li>Seret file <b><code>index.html</code></b> ke situ, lalu klik <b>Commit changes</b>.</li>
+<li>Buka tab <b>Settings</b>, lalu menu <b>Pages</b> di sebelah kiri.</li>
+</ol>
+<ul>
+<li>Branch: pilih <b>main</b>, folder <b>/ (root)</b>, lalu klik <b>Save</b></li>
+</ul>
+<ol>
+<li>Tunggu 1–2 menit, lalu refresh halamannya. Nanti muncul link:</li>
+</ol>
+   <b><code><a href="https://NAMA-AKUN.github.io/lab-kimia/">https://NAMA-AKUN.github.io/lab-kimia/</a></code></b><br>
+<p class=sp></p>
+Itu link situsnya, bisa dibagikan ke guru dan teman. QR code di tombol <b>📱 Buka di HP</b> otomatis ngarah ke link ini.<br>
+<p class=sp></p>
+<b>Kalau nanti ada versi baru:</b> upload lagi <code>index.html</code> yang baru ke repo yang sama, dan file lama otomatis ketimpa.<br>
+<p class=sp></p>
+<h4>Cara 2: offline (tanpa internet)</h4>
+<ul>
+<li>Salin <code>index.html</code> ke laptop, HP, atau flashdisk, lalu <b>dobel-klik</b> filenya. Situsnya langsung kebuka di browser.</li>
+<li>Bisa juga dikirim lewat WhatsApp atau Google Drive. Semua fitur jalan; cuma QR code-nya yang baru berguna kalau situsnya udah online.</li>
+</ul>
+<h4>Cara 3: link cepat (Netlify Drop)</h4>
+<ol>
+<li>Buka <b>app.netlify.com/drop</b>.</li>
+<li>Seret <b>folder</b> yang isinya <code>index.html</code> ke halaman itu, dan langsung dapat link.</li>
+<li>Daftar akun gratis kalau diminta, biar link-nya nggak hilang.</li>
+</ol>
+<h4>Tips presentasi</h4>
+<ul>
+<li>Pakai <b>Chrome</b> atau <b>Edge</b> terbaru.</li>
+<li><b>🔊</b> buat nyalain atau matiin suara, <b>🌙</b> buat mode gelap (enak di proyektor).</li>
+<li>Kalau laptop sekolah berat, pilih <b>Gambar 2D</b> di bawah gambar.</li>
+<li>Data Buku Catatan dan skor Tantangan tersimpan di browser masing-masing perangkat.</li>
+</ul>
+Kalau macet di salah satu langkah, kirim aja screenshot-nya, nanti gue bantu.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 15:07 WIB</time></div><div class="isi">📷 (mengirim screenshot)<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 15:07 WIB</time></div><div class="isi">Gue cek isi repo lu dulu biar tahu persis masalahnya.<br>
+<p class=sp></p>
+Ketemu masalahnya. Di repo <b>Lab-Kimia-</b> cuma ada file <b><code>lab-kimia-virtual.zip</code></b>. GitHub Pages nggak bisa membuka isi zip, jadi dia nyari <code>index.html</code> dan nggak nemu, makanya muncul 404.<br>
+<p class=sp></p>
+<b>Cara benerinnya:</b><br>
+<ol>
+<li><b>Ekstrak zip-nya di laptop dulu.</b> Klik kanan <code>lab-kimia-virtual.zip</code>, pilih <b>Extract All…</b>, lalu <b>Extract</b>. Nanti muncul folder yang isinya file <b><code>index.html</code></b>.</li>
+<li>Buka repo lu di github.com/rezking07/Lab-Kimia-, klik <b>Add file</b>, lalu <b>Upload files</b>.</li>
+<li>Seret file <b><code>index.html</code></b> hasil ekstrak tadi (bukan zip-nya), lalu klik <b>Commit changes</b>.</li>
+<li>Tunggu 1–2 menit, lalu refresh <b>rezking07.github.io/Lab-Kimia-/</b>.</li>
+</ol>
+Kalau mau rapi, file zip di repo boleh dihapus: klik <code>lab-kimia-virtual.zip</code>, ikon <b>⋯</b> di kanan atas, <b>Delete file</b>, lalu <b>Commit changes</b>. Situsnya tetap jalan meskipun zip-nya masih ada.<br>
+<p class=sp></p>
+Kalau udah upload tapi masih 404 setelah 2 menit, kirim screenshot halaman repo-nya, nanti gue cek lagi.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 15:08 WIB</time></div><div class="isi">bisa lu aja gk udh gw konek ke plugin<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 15:08 WIB</time></div><div class="isi">Gue belum bisa upload, karena GitHub nolak akses (error 403) ke repo <b>Lab-Kimia-</b>. Akun lu udah kesambung, tapi <b>aplikasi Claude di GitHub belum diizinkan masuk ke repo itu</b>.<br>
+<p class=sp></p>
+<b>Cara ngasih izinnya (sekali aja, sekitar 1 menit):</b><br>
+<ol>
+<li>Buka <b><a href="https://github.com/apps/claude/installations/select_target">https://github.com/apps/claude/installations/select_target</a></b></li>
+<li>Pilih akun <b>rezking07</b>.</li>
+<li>Di bagian <b>Repository access</b>, pilih <b>Only select repositories</b>, lalu centang <b>Lab-Kimia-</b>. Boleh juga pilih <b>All repositories</b>.</li>
+<li>Klik <b>Install</b> atau <b>Save</b>.</li>
+</ol>
+Kalau halaman itu nggak nyambung, sambungin ulang GitHub dari <b><a href="https://claude.ai/connect-github">https://claude.ai/connect-github</a></b>.<br>
+<p class=sp></p>
+Habis itu, bales <b>&quot;udah&quot;</b>. Gue langsung upload <code>index.html</code>, terus gue cek sampai <b>rezking07.github.io/Lab-Kimia-/</b> beneran kebuka.<br>
+<p class=sp></p>
+Kalau mau cepet tanpa nunggu: ekstrak zip-nya, terus di repo klik <b>Add file → Upload files</b>, seret <b><code>index.html</code></b>, dan klik <b>Commit changes</b>.<br>
+<p class=sp></p>
+Push berhasil. Sekarang gue cek apakah situsnya udah kebuka:<br>
+<p class=sp></p>
+Udah gue upload. <b><code>index.html</code> sekarang ada di repo Lab-Kimia-</b> (branch <code>main</code>), di sebelah zip yang lama.<br>
+<p class=sp></p>
+GitHub Pages butuh sekitar <b>1–2 menit</b> buat memperbarui situsnya. Habis itu refresh:<br>
+<p class=sp></p>
+<b><a href="https://rezking07.github.io/Lab-Kimia-/">https://rezking07.github.io/Lab-Kimia-/</a></b><br>
+<p class=sp></p>
+Yang seharusnya muncul itu beranda Lab Kimia Virtual, bukan 404 lagi. Gue nggak bisa ngecek link itu sendiri karena jaringan di sini nggak bisa buka github.io, jadi kabarin ya kalau udah kebuka.<br>
+<p class=sp></p>
+<b>Kalau masih 404 setelah 2 menit:</b><br>
+<ul>
+<li>Tekan <b>Ctrl + Shift + R</b> biar browser nggak pakai versi lama.</li>
+<li>Cek <b>Settings → Pages</b> di repo. Tulisan <b>Branch: main</b> dan <b>/ (root)</b> harus kepilih.</li>
+</ul>
+Gue juga nambahin file kecil <code>.nojekyll</code> biar GitHub langsung nampilin halamannya apa adanya tanpa diproses dulu. Zip yang lama masih ada di repo dan nggak ganggu situsnya. Kalau mau, bilang aja, nanti gue hapus.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 15:17 WIB</time></div><div class="isi">kalo ditanya codingnya pake apa jawab apa<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 15:18 WIB</time></div><div class="isi">Jawab sesuai yang beneran dipakai. Ini daftarnya, plus kalimat yang bisa langsung lu pakai.<br>
+<p class=sp></p>
+<b>Teknologi yang dipakai:</b><br>
+<ul>
+<li><b>HTML, CSS, dan JavaScript</b> murni, tanpa framework kayak React. Semua tampilan, tombol, dan simulasinya ditulis langsung pakai JavaScript.</li>
+<li><b>three.js</b> buat model 3D: alat lab yang bisa diputar, gelembung, dan elektron yang mengalir.</li>
+<li><b>Web Audio API</b> buat efek suara. Suaranya nggak diambil dari file rekaman, tapi dibikin langsung oleh kode di browser.</li>
+<li><b>SVG</b> buat gambar 2D-nya.</li>
+<li><b>esbuild</b> buat menggabungkan semua file kode jadi satu <code>index.html</code>, makanya situsnya bisa jalan offline.</li>
+<li><b>Node.js</b> buat tes otomatis. Ada 123 tes yang ngecek rumus kimianya, misalnya E°sel, Hukum Faraday, dan penamaan IUPAC.</li>
+<li><b>GitHub Pages</b> buat hosting (online gratis).</li>
+</ul>
+<b>Jawaban singkat:</b><br>
+<blockquote>&quot;Pakai HTML, CSS, dan JavaScript, dengan library three.js untuk model 3D-nya. Di-hosting gratis di GitHub Pages.&quot;</blockquote>
+<p class=sp></p>
+<b>Satu hal penting:</b> kalau ditanya cara bikinnya, bilang jujur kalau lu dibantu AI, yaitu <b>Claude Code</b>. Misalnya:<br>
+<p class=sp></p>
+<blockquote>&quot;Saya yang merancang isi, fitur, dan materi kimianya, lalu kodenya saya buat dengan bantuan AI (Claude Code).&quot;</blockquote>
+<p class=sp></p>
+Alasannya:<br>
+<ul>
+<li>Guru biasanya lebih menghargai kejujuran, dan banyak sekolah sekarang mengizinkan AI asal disebutkan.</li>
+<li>Kalau ngaku nulis semua kodenya sendiri, terus ditanya detail kodenya dan nggak bisa jawab, malah jadi masalah.</li>
+<li>Bagian yang beneran kerjaan lu tetap layak dibanggakan: nentuin fitur, ngecek kebenaran materi kimianya, nguji tampilannya, dan publish ke internet.</li>
+</ul>
+Kalau mau, gue bisa jelasin cara kerja beberapa bagian penting pakai bahasa sederhana, misalnya cara situsnya menghitung E°sel atau cara gelembungnya mengikuti Hukum Faraday, biar lu siap kalau ditanya lebih dalam.<br></div></div><div class="pesan siswa"><div class="kepala"><b>Rezky</b><time>05/12 15:18 WIB</time></div><div class="isi">bisakah gw kirim history chat ini ke guru gw<br></div></div><div class="pesan ai"><div class="kepala"><b>Claude Code (AI)</b><time>05/12 15:18 WIB</time></div><div class="isi">Bisa. Gue cek dulu riwayat chat yang tersimpan, biar bisa gue rapiin jadi satu file yang enak dibaca guru lu.<br>
+<p class=sp></p>
+Riwayat chat-nya lengkap, dari ide pertama sampai sekarang (39 pesan). Gue rapiin jadi satu halaman yang enak dibaca. Isinya cuma percakapan lu dan gue; perintah teknis dan catatan sistem dibuang.<br>
+<p class=sp></p>
+Tampilannya udah rapi, tapi tabel masih muncul sebagai teks mentah. Gue ubah jadi tabel beneran, dan jamnya gue ganti ke WIB:<br></div></div>
+</main></body></html>
